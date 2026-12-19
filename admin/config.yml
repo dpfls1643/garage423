@@ -23,11 +23,9 @@ collections:
             max: 16
             summary: "{{fields.title}}"
             fields:
-              - { label: 프로젝트 이름, name: title, widget: string, required: false }
+              - { label: 관리용 이름 (사이트에는 안 보여요), name: title, widget: string, required: false }
               - { label: 위치, name: location, widget: string, required: false, hint: "예) 부산 해운대구" }
               - { label: 공간, name: space, widget: select, options: ["주거", "상업"], required: false }
-              - { label: 면적, name: area, widget: string, required: false, hint: "예) 32평" }
-              - { label: 기간, name: period, widget: string, required: false, hint: "예) 6주" }
               - { label: 대표사진 (메인 화면과 첫 장), name: cover, widget: image, required: false }
               - label: 인테리어 사진 (개수 제한 없음, 대표사진 다음에 순서대로 보여요)
                 name: photos
