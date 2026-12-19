@@ -1,16 +1,15 @@
 {
   "projects": [
     {
-      "title": "프로젝트 01",
-      "location": "",
-      "space": "",
+      "title": "도자기 공방 카페",
+      "location": "부산 사하구 감천동",
+      "space": "상업",
       "area": "",
       "period": "",
       "cover": "/img/uploads/kakaotalk_261219_161356-1-.jpg",
       "photos": [
         "/img/uploads/유럽풍-석회벽과-우드-빌트인-선반.png",
         "/img/uploads/유럽풍-석회벽과-우드-빌트인-선반.png",
-        "/img/uploads/따뜻한-조명이-감도는-우드-빌트인-코너.png",
         "/img/uploads/따뜻한-우드-인테리어-쇼룸.png",
         "/img/uploads/갈색-줄눈의-모던-욕실.png",
         "/img/uploads/깔끔한-타일-욕실과-미니멀-설비.png"
