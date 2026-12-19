@@ -831,6 +831,26 @@ window.AboutComponent = AboutComponent;
     clearTimeout(closeT);
     closeT = setTimeout(removePost, 720);
   }
+  /* every photo gets the same width: the narrowest width any of them has when fitted whole inside the screen */
+  function fitPhotos(box) {
+    var imgs = Array.prototype.slice.call(box.querySelectorAll('[data-picture-slot] img'));
+    if (!imgs.length) return;
+    var apply = function () {
+      if (!box.isConnected) return;
+      var slot = imgs[0].parentNode, cs = getComputedStyle(slot.parentNode);
+      var W = slot.parentNode.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+      var H = window.innerHeight - 2 * parseFloat(cs.paddingTop);
+      var w = W;
+      imgs.forEach(function (im) { if (im.naturalWidth && im.naturalHeight) w = Math.min(w, H * im.naturalWidth / im.naturalHeight, W); });
+      imgs.forEach(function (im) { im.style.width = Math.round(w) + 'px'; });
+    };
+    var left = imgs.length;
+    imgs.forEach(function (im) {
+      if (im.complete) { if (--left === 0) apply(); }
+      else { var d = function () { if (--left === 0) apply(); }; im.addEventListener('load', d); im.addEventListener('error', d); }
+    });
+    window.addEventListener('resize', apply);
+  }
   function openFrom(el, kind) {
     clearTimeout(closeT); removePost();
     var cards = Array.prototype.slice.call(document.querySelectorAll('.cut'));
@@ -854,7 +874,7 @@ window.AboutComponent = AboutComponent;
         var sst = SLOT_STYLE.replace('__SBG__', src ? 'transparent' : bg);
         if (src) sst = sst.replace(/height: calc\(100vh - clamp\(20px, 2\.8vw, 36px\)\)/, 'height: auto; min-height: 0');
         slots += '<div data-picture-slot="" style="' + sst + '">' +
-          (src ? '<img src="' + esc(src) + '" alt="" style="display: block; width: 100%; height: auto">' : (i === 0 ? '' : '인테리어 사진 ' + (i + 1))) + '</div>\n';
+          (src ? '<img src="' + esc(src) + '" alt="" style="display: block; width: 100%; max-width: 100%; height: auto">' : (i === 0 ? '' : '인테리어 사진 ' + (i + 1))) + '</div>\n';
       }
       var paras = String(p.text || '').split(/\n\s*\n/).map(function (t) { return t.trim(); }).filter(Boolean);
       var text = paras.length ? paras.map(function (t) { return '<p style="margin: 0">' + esc(t).replace(/\n/g, '<br>') + '</p>'; }).join('\n')
@@ -877,6 +897,7 @@ window.AboutComponent = AboutComponent;
     postCard = idx >= 0 ? el : null;
     state.post = { kind: kind };
     postEl.querySelectorAll('[data-close]').forEach(function (b) { b.addEventListener('click', closePost); });
+    if (kind !== 'about') fitPhotos(postEl);
     if (kind === 'about' && window.AboutComponent) {
       aboutInst = new window.AboutComponent({ embedded: true });
       try { aboutInst.componentDidMount(); } catch (e) { console.error(e); }
