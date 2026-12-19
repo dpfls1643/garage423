@@ -3,8 +3,6 @@ backend:
   name: github
   repo: dpfls1643/garage423
   branch: main
-  base_url: https://api.netlify.com
-  site_domain: garage423-nuoq.netlify.app
 
 locale: ko
 media_folder: img/uploads
