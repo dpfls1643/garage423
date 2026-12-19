@@ -1,0 +1,1044 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garage.423 — 인테리어 · 공간 브랜딩 스튜디오</title>
+<meta name="description" content="Garage.423 · 부산 인테리어 디자인 · 설계 · 브랜딩 · 홈스타일링 스튜디오. 흘러가는 시간 속에서 저마다의 이야기를 발견하고, 이야기의 가치를 남깁니다.">
+<meta property="og:title" content="Garage.423">
+<meta property="og:description" content="우리는 흘러가는 시간들 속에서 저마다의 이야기를 발견하고, 이야기의 가치를 남깁니다.">
+<meta property="og:image" content="img/logo-symbol.png">
+<link rel="icon" type="image/png" href="img/logo-symbol.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&amp;family=Noto+Serif+KR:wght@300;400&amp;display=swap" rel="stylesheet">
+<style>
+
+@font-face{font-family:"Pretendard";src:url(img/pretendard-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+*{cursor:url(img/cursor.png) 6 0, auto!important}
+body{margin:0;background:#171717}
+a{color:#f9f9f8}a:hover{color:#2F9DD9}
+.cut{position:absolute;inset:0;opacity:0}
+.fast .cut{animation:g423cut 7s linear infinite}
+.fast .veil{animation:g423veil 7s linear infinite}
+.fast .logo{animation:g423logo 7s cubic-bezier(.2,.7,.2,1) infinite}
+.fast .cut:nth-child(1){animation-delay:0.00s}.fast .cut:nth-child(2){animation-delay:0.45s}.fast .cut:nth-child(3){animation-delay:0.90s}.fast .cut:nth-child(4){animation-delay:1.35s}.fast .cut:nth-child(5){animation-delay:1.80s}.fast .cut:nth-child(6){animation-delay:2.25s}.fast .cut:nth-child(7){animation-delay:2.70s}.fast .cut:nth-child(8){animation-delay:3.15s}
+@keyframes g423cut{0%{opacity:1;transform:scale(1.08)}6.4%{opacity:1;transform:scale(1)}6.43%,100%{opacity:0}}
+@keyframes g423veil{0%,51%{opacity:0}53%,95%{opacity:1}100%{opacity:0}}
+@keyframes g423logo{0%,52%{opacity:0;transform:scale(.86)}58%,95%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1)}}
+.wr{stroke-dasharray:1 1;stroke-dashoffset:1}
+@keyframes g423wr{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes g423bulb{0%{opacity:0;transform:translateY(0)}1%{opacity:1}100%{opacity:1;transform:translateY(var(--l))}}
+.logo-mode header{background:#ffffff!important}
+.logo-mode .pan,.logo-mode .shade,.logo-mode .veil,.logo-mode .depth,.logo-mode .gdepth{display:none!important}
+.scrolltext{display:none;opacity:clamp(0,calc(var(--s) * 2.2 - .5),1);transform:translate(-50%,-50%) translateY(calc((1 - var(--s)) * 24px));transition:opacity .4s ease,transform .5s cubic-bezier(.2,.8,.2,1)}
+.gather .scrolltext{display:block}
+.hcard{display:none}
+.gather .hcard{display:block;animation:g423hmix 1.3s ease-in-out 5.05s forwards}
+.gather header{isolation:isolate}
+.intro-on .hcard{opacity:0;animation:g423show .01s linear 4.55s forwards,g423hmix 1.3s ease-in-out 5.05s forwards}
+@keyframes g423show{to{opacity:1}}
+@keyframes g423hmix{0%{opacity:1;z-index:5;transform:scale(.34) rotate(6deg)}28%{z-index:5;transform:translate(-30px,14px) scale(.34) rotate(-8deg)}30%{z-index:-1}70%{opacity:.6}100%{opacity:0;z-index:-1;transform:translate(24px,-18px) scale(.3) rotate(-22deg)}}
+.intro,.tag{display:none}
+.intro-on .intro{display:block;animation:g423introbg 5s linear both}
+.intro-on .tag{display:block;animation:g423hide .01s linear 2.57s both}
+.intro .card{opacity:0;animation:g423card 3s linear 2.57s forwards}
+.intro .flash{animation:g423flash 1.5s cubic-bezier(.3,0,.2,1) 2.42s both}
+.intro .card{filter:brightness(1)}
+.intro-on .intro .card{animation:g423card 3s linear 2.57s forwards,g423bloom 1.6s ease-out 2.57s both}
+@keyframes g423bloom{0%{filter:brightness(2.4) contrast(.7)}55%{filter:brightness(1.25) contrast(.92)}100%{filter:none}}
+.still .wr{animation:none!important;stroke-dashoffset:0}
+.still .bulb{animation:none!important;transform:translateY(var(--l))}
+.edit .intro{display:block!important;position:relative!important;inset:auto!important;height:880px;animation:none!important;background:#ecebe8!important}
+.edit .intro .stage,.edit .intro .flash{display:none}
+.edit .intro .card{opacity:1;animation:none!important;transform:rotate(-3deg);box-shadow:0 1.2em 3em rgba(0,0,0,.22)}
+@keyframes g423hide{to{opacity:0}}
+@keyframes g423flash{0%{opacity:0}3%{opacity:.9}6%{opacity:.25}10%{opacity:1}40%{opacity:1}100%{opacity:0}}
+@keyframes g423introbg{0%,51%{background:#ffffff;visibility:visible}69%,76%{background:#ecebe8}85%{background:rgba(236,235,232,0)}99%{background:rgba(236,235,232,0);visibility:visible}100%{background:rgba(236,235,232,0);visibility:hidden}}
+@keyframes g423card{0%{opacity:1;transform:scale(2.2) rotate(0);box-shadow:0 0 0 rgba(0,0,0,0)}34%,44%{opacity:1;transform:scale(1) rotate(-3deg);box-shadow:0 1.2em 3em rgba(0,0,0,.22)}60%,66%{opacity:1;transform:translateY(var(--dy, 55px)) scale(.34) rotate(6deg);box-shadow:0 .6em 1.4em rgba(0,0,0,.25)}66.1%,100%{opacity:0;transform:translateY(var(--dy, 55px)) scale(.34) rotate(6deg)}}
+@keyframes g423pop{0%{opacity:0;transform:scale(.92)}100%{opacity:1;transform:none}}
+.extra,.gdepth{display:none}
+.gather header{perspective:1100px}
+.gather .pan,.gather .stack{transform-style:preserve-3d}
+.gather .stack{animation:g423spin 46s linear infinite}
+.gather .pan{scale:calc(1 + var(--s) * 1.3);transition:transform 1.2s cubic-bezier(.16,.8,.24,1),scale .6s cubic-bezier(.2,.8,.2,1)}
+@property --hz{syntax:"<number>";inherits:false;initial-value:1}
+.gather .cut{--hz:1;transition:--hz .6s cubic-bezier(.22,.9,.3,1),box-shadow .6s ease}
+.gather .cut:hover{--hz:1.28;box-shadow:0 18px 36px -12px rgba(0,0,0,.45)}
+.hcard{pointer-events:none}
+.post.project{animation:g423clip .85s cubic-bezier(.65,0,.2,1) both}
+.post-hero{animation:g423zoom .85s cubic-bezier(.65,0,.2,1) both}
+@keyframes g423clip{from{clip-path:var(--clip-from)}to{clip-path:inset(0px 0px 0px 0px round 0px)}}
+@keyframes g423zoom{from{transform:scale(.5)}to{transform:none}}
+.post.project.closing{animation:g423clipout .7s cubic-bezier(.65,0,.35,1) both}
+.post.project.closing .post-hero{animation:g423zoomout .7s cubic-bezier(.65,0,.35,1) both}
+.post.closing .post-body{animation:none;opacity:0;transition:opacity .25s ease}
+.post.about.closing{animation:g423postout .6s cubic-bezier(.65,0,.35,1) both}
+@keyframes g423clipout{from{clip-path:inset(0px 0px 0px 0px round 0px)}to{clip-path:var(--clip-from)}}
+@keyframes g423zoomout{from{transform:none}to{transform:scale(.5)}}
+@keyframes g423postout{from{transform:none;opacity:1}to{transform:scale(.25);opacity:0}}
+@keyframes g423sq{from{opacity:.08}to{opacity:1}}
+@supports (animation-timeline: view()){.seq{view-timeline:--seq block}.sq{animation:g423sq linear both;}.sq[style*="--i: -1;"]{animation:none;opacity:1}.sq{animation-timeline:--seq;animation-range:contain calc(var(--i) / var(--n) * 100%) contain calc((var(--i) + 1) / var(--n) * 100%)}}
+@keyframes g423rv{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@supports (animation-timeline: view()){.rv>p,.rv>div>div{animation:g423rv linear both;animation-timeline:view();animation-range:entry 0% cover 30%}}
+.post-body{animation:g423postup .7s ease .55s both}
+.post.about{animation:g423postin .7s cubic-bezier(.2,.8,.2,1) both}
+.post.about .post-body{animation-delay:.45s}
+@keyframes g423postin{from{transform:scale(.25);opacity:0;border-radius:6px}to{transform:none;opacity:1;border-radius:0}}
+@keyframes g423postup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.gather .cut{cursor:pointer}
+.gather .extra{display:block}
+.gather header{background:#ffffff!important}
+.gather .shade,.gather .veil,.gather .depth{display:none}
+.gather .cut{inset:auto;left:50%;top:50%;width:calc(var(--w) * .62);height:auto!important;aspect-ratio:var(--a);font-size:0!important;box-shadow:0 10px 24px -10px rgba(0,0,0,.4);backface-visibility:hidden;animation:g423gather 6.4s ease-in-out both,g423face 46s linear infinite}
+.gather .cut:nth-child(1){animation-delay:0.000s,0s}.gather .cut:nth-child(2){animation-delay:0.035s,0s}.gather .cut:nth-child(3){animation-delay:0.070s,0s}.gather .cut:nth-child(4){animation-delay:0.105s,0s}.gather .cut:nth-child(5){animation-delay:0.140s,0s}.gather .cut:nth-child(6){animation-delay:0.175s,0s}.gather .cut:nth-child(7){animation-delay:0.210s,0s}.gather .cut:nth-child(8){animation-delay:0.245s,0s}.gather .cut:nth-child(9){animation-delay:0.280s,0s}.gather .cut:nth-child(10){animation-delay:0.315s,0s}.gather .cut:nth-child(11){animation-delay:0.350s,0s}.gather .cut:nth-child(12){animation-delay:0.385s,0s}.gather .cut:nth-child(13){animation-delay:0.420s,0s}.gather .cut:nth-child(14){animation-delay:0.455s,0s}.gather .cut:nth-child(15){animation-delay:0.490s,0s}.gather .cut:nth-child(16){animation-delay:0.525s,0s}
+.sym{background:url(img/logo-symbol.png) center/contain no-repeat}
+.glogo .sym{position:absolute;inset:0}
+.gather .glogo .sym{animation:12s linear infinite}
+.gather .s1{animation-name:g423s1}.gather .s2{animation-name:g423s2}.gather .s3{animation-name:g423s3}.gather .s4{animation-name:g423s4}.gather .s5{animation-name:g423s5}.gather .s6{animation-name:g423s6}.gather .s7{animation-name:g423s7}
+@keyframes g423s1{0%,27%{clip-path:inset(0 68% 0 0)}28%,54%{clip-path:inset(0 68% 100% 0)}57%,100%{clip-path:inset(0 68% 0 0)}}
+@keyframes g423s2{0%,27%{clip-path:inset(0 63% 0 23%)}28%,57%{clip-path:inset(0 63% 100% 23%)}59%,100%{clip-path:inset(0 63% 0 23%)}}
+@keyframes g423s3{0%,27%{clip-path:inset(18% 22% 12% 0)}28%,59%{clip-path:inset(18% 100% 12% 0)}63%,100%{clip-path:inset(18% 22% 12% 0)}}
+@keyframes g423s4{0%,27%{clip-path:circle(10% at 43% 23%)}28%,63%{clip-path:circle(0% at 43% 23%)}64%,100%{clip-path:circle(10% at 43% 23%)}}
+@keyframes g423s5{0%,27%{clip-path:circle(10% at 50% 67%)}28%,64%{clip-path:circle(0% at 50% 67%)}65%,100%{clip-path:circle(10% at 50% 67%)}}
+@keyframes g423s6{0%,27%{clip-path:inset(0 0 0 58%)}28%,65%{clip-path:inset(0 0 100% 58%)}68%,100%{clip-path:inset(0 0 0 58%)}}
+@keyframes g423s7{0%,27%{clip-path:inset(50% 0 0 58%)}28%,68%{clip-path:inset(50% 42% 0 58%)}71%,100%{clip-path:inset(50% 0 0 58%)}}
+.gather .glogo{animation:g423glogo 12s cubic-bezier(.7,0,.2,1) infinite}
+@keyframes g423gather{0%,78%{opacity:1;translate:var(--px) var(--py) 0px;rotate:var(--r);scale:1.1}100%{opacity:1;translate:var(--sx) var(--sy) var(--sz);rotate:0deg;scale:var(--hz)}}
+@keyframes g423face{from{transform:translate(-50%,-50%) rotateY(0deg)}to{transform:translate(-50%,-50%) rotateY(360deg)}}
+@keyframes g423spin{from{transform:rotateY(0deg)}to{transform:rotateY(-360deg)}}
+@keyframes g423glogo{0%,14%{opacity:1;transform:translate(-50%,-50%) scale(.42)}28%{opacity:0;transform:translate(-50%,-50%) scale(.3)}50%{opacity:0;transform:translate(-50%,-50%) scale(1)}53%,76%{opacity:1;transform:translate(-50%,-50%) scale(1)}90%,100%{opacity:1;transform:translate(-50%,-50%) scale(.42)}}
+.edit .extra{display:flex}
+.kb .cut{animation:g423kbA 24s linear infinite}
+.kb .cut:nth-child(even){animation-name:g423kbB}
+.kb .cut:nth-child(1){animation-delay:0s}.kb .cut:nth-child(2){animation-delay:2.5s}.kb .cut:nth-child(3){animation-delay:5s}.kb .cut:nth-child(4){animation-delay:7.5s}.kb .cut:nth-child(5){animation-delay:10s}.kb .cut:nth-child(6){animation-delay:12.5s}.kb .cut:nth-child(7){animation-delay:15s}.kb .cut:nth-child(8){animation-delay:17.5s}
+.kb .veil{animation:g423kbveil 24s linear infinite}
+.kb .logo{animation:g423kblogo 24s ease-in-out infinite}
+.kb .shade{background:radial-gradient(ellipse at 50% 60%,rgba(0,0,0,0) 40%,rgba(0,0,0,.45) 100%)}
+.kb .logo img{filter:brightness(0) invert(0.976) drop-shadow(0 0 18px rgba(255,255,255,.55))!important}
+@keyframes g423kbA{0%{opacity:0;transform:scale(1.18) translate(-3%,2%)}2.5%{opacity:1}10.4%{opacity:1}12.9%,100%{opacity:0;transform:scale(1.03) translate(2%,-1%)}}
+@keyframes g423kbB{0%{opacity:0;transform:scale(1.04) translate(3%,1%)}2.5%{opacity:1}10.4%{opacity:1}12.9%,100%{opacity:0;transform:scale(1.18) translate(-2%,-2%)}}
+@keyframes g423kbveil{0%,80%{opacity:0}85%,96%{opacity:1}100%{opacity:0}}
+@keyframes g423kblogo{0%,82%{opacity:0;transform:scale(.94) translateY(8px)}88%{opacity:1;transform:scale(1) translateY(0)}96%{opacity:1;transform:scale(1.03) translateY(-4px)}100%{opacity:0;transform:scale(1.03) translateY(-4px)}}
+.edit .stack{position:relative!important;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;padding:112px 48px 48px}
+.edit .cut{position:relative;inset:auto;opacity:1;animation:none;aspect-ratio:4/3;height:auto!important}
+.edit .pan{position:relative!important;inset:auto!important;transform:none!important}.edit .veil,.edit .logo,.edit .shade{display:none!important}
+button:disabled{opacity:.35;cursor:default!important}
+.tex{position:absolute;inset:0;background:url(img/paper.webp) 0 0/100% 100%;opacity:.55}
+.spread::after{content:"";position:absolute;left:47%;width:6%;top:0;bottom:0;background:linear-gradient(90deg,transparent,rgba(0,0,0,.07) 50%,transparent);pointer-events:none}
+@media (max-width:720px){.edit .stack{grid-template-columns:repeat(4,minmax(0,1fr));padding:96px 16px 24px}.navlinks{display:none!important}.bar{grid-template-columns:auto 1fr auto!important}}
+@media (prefers-reduced-motion:reduce){.gather .stack{animation:none!important}.gather .cut{transition:none!important}.intro-on .hcard{opacity:1!important;animation:none!important}.intro-on .intro{display:none!important}.intro-on .site{animation:none!important}.wr{animation:none!important;stroke-dashoffset:0!important}.bulb{animation:none!important;transform:translateY(var(--l))}.st{animation:none!important;stroke-dashoffset:0!important}.logo-mode .tag{animation:none!important}.glogo .sym,.drip,.mist{animation:none!important}.gather .cut,.gather .glogo{animation:none!important;opacity:1!important;transform:translate(-50%,-50%) translate(var(--x,0),var(--y,0))!important}.gather .glogo{transform:translate(-50%,-50%) scale(.42)!important}.pan,.depth{transform:none!important}.cut,.veil,.logo{animation:none!important}.veil,.logo{opacity:1}}
+
+
+.g423step .g423body{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .5s cubic-bezier(.2,.8,.2,1),opacity .4s ease}
+.g423step:hover .g423body,.g423step:focus-within .g423body{grid-template-rows:1fr;opacity:1}
+@font-face{font-family:"PretendardXB";src:url(img/pretendard-extrabold-digits.woff2) format("woff2");font-weight:800;font-display:swap}
+@keyframes g423blink{50%{opacity:0}}
+@keyframes g423bobk{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+.g423bob{display:inline-block;animation:g423bobk 1.4s ease-in-out infinite}
+.g423body p{position:relative;padding-left:16px;transform-origin:0 50%;transition:transform .35s cubic-bezier(.2,.8,.2,1),color .3s ease}
+.g423body p:hover{transform:scale(1.25);color:#2a2a2a;z-index:2}
+.g423body p::before{content:"–";position:absolute;left:0;color:#c8c8c5}
+.g423rev{opacity:0;transform:translateY(36px);transition:opacity .9s ease,transform 1s cubic-bezier(.2,.8,.2,1)}
+.g423rev.g423in{opacity:1;transform:none}
+.g423svc.g423in{transition:opacity .9s ease,transform .45s cubic-bezier(.2,.8,.2,1);transform-origin:0 50%}
+.g423svc{position:relative}
+.g423svc.g423in:hover{transform:scale(1.45);z-index:2}
+.g423svc span{transition:color .3s ease}
+.g423svc:hover span:first-child{color:#111}
+.g423th *{vector-effect:non-scaling-stroke}
+.g423caret{display:inline-block;width:0;overflow:visible;font-weight:300;color:#3a3a3a;animation:g423blink .9s steps(1) infinite}
+@media (hover:none){.g423step .g423body{grid-template-rows:1fr;opacity:1}}
+.g423-about-root a{color:#3a3a3a}.g423-about-root a:hover{color:#171717}
+
+html,body{margin:0}
+</style>
+</head>
+<body>
+<div id="g423-root" class="play gather intro-on" style="--dy: 55px; --s: 0; background: #ffffff; font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif; color: #f9f9f8; font-size: 10px">
+<div class="intro" aria-hidden="true" style="position: fixed; inset: 0; z-index: 100; background: #ffffff; overflow: hidden; pointer-events: none">
+<div class="stage" style="position: absolute; inset: 0">
+<svg class="tag" viewBox="0 0 1076 448" role="img" aria-label="Garage.423 4:2 로고" style="position: absolute; left: 50%; top: 50%; width: min(600px, 72vw); height: auto; transform: translate(-50%, -50%); overflow: visible">
+<defs>
+<mask id="g423tag" maskUnits="userSpaceOnUse" x="-80" y="-80" width="1236" height="608">
+<path class="wr" d="M335 30 L180 170 L25 315" fill="none" stroke="#ffffff" stroke-width="80" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.20s cubic-bezier(.4,0,.6,1) 0.00s both"></path>
+<path class="wr" d="M95 292 L250 262 L360 235 L600 180 L835 128" fill="none" stroke="#ffffff" stroke-width="70" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.30s cubic-bezier(.3,0,.9,1) 0.23s both"></path>
+<path class="wr" d="M468 118 L472 122" fill="none" stroke="#ffffff" stroke-width="95" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.04s cubic-bezier(0,0,1,1) 1.26s both"></path>
+<path class="wr" d="M586 106 L590 110" fill="none" stroke="#ffffff" stroke-width="95" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.04s cubic-bezier(0,0,1,1) 1.36s both"></path>
+<path class="wr" d="M538 303 L542 307" fill="none" stroke="#ffffff" stroke-width="95" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.04s cubic-bezier(0,0,1,1) 1.46s both"></path>
+<path class="wr" d="M830 130 L770 250 L700 365" fill="none" stroke="#ffffff" stroke-width="120" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.12s cubic-bezier(0,0,1,1) 0.53s both"></path>
+<path class="wr" d="M680 395 L850 355 L1055 318" fill="none" stroke="#ffffff" stroke-width="130" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.19s cubic-bezier(0,0,.35,1) 0.65s both"></path>
+<path d="M330 25 L318 200 L300 425" fill="none" stroke="#000000" stroke-width="175" stroke-linecap="round"></path>
+<path class="wr" d="M335 30 L180 170 L25 315" fill="none" stroke="#ffffff" stroke-width="50" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.20s cubic-bezier(.4,0,.6,1) 0.00s both"></path>
+<path class="wr" d="M95 292 L250 262 L360 235 L600 180 L835 128" fill="none" stroke="#ffffff" stroke-width="40" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.30s cubic-bezier(.3,0,.9,1) 0.23s both"></path>
+<path class="wr" d="M330 25 L318 200 L300 425" fill="none" stroke="#ffffff" stroke-width="170" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.22s cubic-bezier(.5,0,.35,1) 0.94s both"></path>
+</mask>
+</defs>
+<g>
+<image href="img/logo-symbol.png" x="0" y="0" width="1076" height="448" mask="url(#g423tag)"></image>
+</g>
+</svg>
+</div>
+<div class="card" style="position: absolute; left: 50%; top: 50%; font-size: 1.4vmin; width: 30em; box-sizing: border-box; padding: 1.6em 1.6em 7em; margin-left: -15em; margin-top: -15em; background: #fbfaf7; transform-origin: 50% 42.4%">
+<div class="photo" style="width: 26.8em; height: 26.8em; background: #ffffff; display: flex; align-items: center; justify-content: center; overflow: hidden">
+<svg class="still" viewBox="0 0 1076 448" role="img" aria-label="Garage.423 4:2 로고" style="display: block; width: 80%; height: auto; overflow: visible">
+<defs>
+<mask id="g423still" maskUnits="userSpaceOnUse" x="-80" y="-80" width="1236" height="608">
+<path class="wr" d="M335 30 L180 170 L25 315" fill="none" stroke="#ffffff" stroke-width="80" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.20s cubic-bezier(.4,0,.6,1) 0.00s both"></path>
+<path class="wr" d="M95 292 L250 262 L360 235 L600 180 L835 128" fill="none" stroke="#ffffff" stroke-width="70" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.30s cubic-bezier(.3,0,.9,1) 0.23s both"></path>
+<path class="wr" d="M468 118 L472 122" fill="none" stroke="#ffffff" stroke-width="95" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.04s cubic-bezier(0,0,1,1) 1.26s both"></path>
+<path class="wr" d="M586 106 L590 110" fill="none" stroke="#ffffff" stroke-width="95" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.04s cubic-bezier(0,0,1,1) 1.36s both"></path>
+<path class="wr" d="M538 303 L542 307" fill="none" stroke="#ffffff" stroke-width="95" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.04s cubic-bezier(0,0,1,1) 1.46s both"></path>
+<path class="wr" d="M830 130 L770 250 L700 365" fill="none" stroke="#ffffff" stroke-width="120" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.12s cubic-bezier(0,0,1,1) 0.53s both"></path>
+<path class="wr" d="M680 395 L850 355 L1055 318" fill="none" stroke="#ffffff" stroke-width="130" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.19s cubic-bezier(0,0,.35,1) 0.65s both"></path>
+<path d="M330 25 L318 200 L300 425" fill="none" stroke="#000000" stroke-width="175" stroke-linecap="round"></path>
+<path class="wr" d="M335 30 L180 170 L25 315" fill="none" stroke="#ffffff" stroke-width="50" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.20s cubic-bezier(.4,0,.6,1) 0.00s both"></path>
+<path class="wr" d="M95 292 L250 262 L360 235 L600 180 L835 128" fill="none" stroke="#ffffff" stroke-width="40" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.30s cubic-bezier(.3,0,.9,1) 0.23s both"></path>
+<path class="wr" d="M330 25 L318 200 L300 425" fill="none" stroke="#ffffff" stroke-width="170" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.22s cubic-bezier(.5,0,.35,1) 0.94s both"></path>
+</mask>
+</defs>
+<g>
+<image href="img/logo-symbol.png" x="0" y="0" width="1076" height="448" mask="url(#g423still)"></image>
+</g>
+</svg>
+</div>
+</div>
+<div class="flash" style="position: absolute; inset: 0; background: #ffffff; opacity: 0"></div>
+</div>
+<div class="site" style="position: relative">
+<div class="bar" style="position: absolute; top: max(calc(100vh - 76px), 404px); left: 0; right: 0; z-index: 40; mix-blend-mode: difference; height: 76px; display: flex; align-items: center; justify-content: center">
+<div style="position: relative">
+<a href="./" aria-label="Garage.423 홈" style="display: block; text-decoration: none"><span style="display: block; height: calc(64px * 0.64); overflow: hidden"><img src="img/logo.svg" alt="Garage.423" style="display: block; height: 64px; width: auto; filter: brightness(0) invert(0.77)"></span></a>
+</div>
+<nav style="position: absolute; right: clamp(16px, 3vw, 40px); top: 50%; transform: translateY(-50%); display: flex; align-items: center; gap: 18px; white-space: nowrap">
+<a href="#about" id="g423-aboutlink" style="text-decoration: none; color: #c5c5c5; font-size: 11px; font-weight: 600; letter-spacing: 0.12em">ABOUT</a>
+<a id="g423-instalink" href="https://www.instagram.com/garage42.3/" target="_blank" rel="noopener" style="text-decoration: none; color: #c5c5c5; font-size: 11px; font-weight: 600; letter-spacing: 0.12em">INSTAGRAM</a>
+<a href="#consult" id="g423-consultlink" style="text-decoration: none; color: #c5c5c5; font-size: 11px; font-weight: 600; letter-spacing: 0.12em">CONTACT</a>
+</nav>
+</div>
+<header id="top" style="position: relative; height: 100vh; min-height: 480px; overflow: hidden; background: #171717">
+<div class="pan" style="position: absolute; inset: -5%; transition: transform 1.2s cubic-bezier(.16,.8,.24,1); transform: rotateX(0deg) rotateY(0deg)">
+<div class="stack" style="position: absolute; inset: 0">
+<div class="cut" data-picture-slot="" style="--x: 27.5vw; --y: -1.7vw; --px: 2.2vw; --py: -0.3vw; --r: -3deg; --w: 10vw; --a: 16 / 10; --mx: 4.8vw; --my: -7.7vw; --mr: 2deg; --za: 11; --zb: 5; --zc: 13; height: 100%; background: #3d4a52; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #f9f9f8; --sx: 15.3vmin; --sy: 30.7vmin; --sz: 0.0vmin;">시공사진 01</div>
+<div class="cut" data-picture-slot="" style="--x: 27.5vw; --y: 4.7vw; --px: 1.6vw; --py: 1.5vw; --r: -7deg; --w: 10vw; --a: 1 / 1; --mx: -14.8vw; --my: -1.2vw; --mr: -24deg; --za: 12; --zb: 2; --zc: 7; height: 100%; background: #5c5c5a; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #f9f9f8; --sx: -19.0vmin; --sy: 26.7vmin; --sz: 13.9vmin;">시공사진 02</div>
+<div class="cut" data-picture-slot="" style="--x: 19.7vw; --y: 15.0vw; --px: 1.4vw; --py: -0.7vw; --r: 7deg; --w: 5vw; --a: 16 / 10; --mx: 10.5vw; --my: -6.8vw; --mr: -15deg; --za: 3; --zb: 14; --zc: 2; height: 100%; background: #2b3a44; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #f9f9f8; --sx: 2.8vmin; --sy: 22.5vmin; --sz: -25.6vmin;">시공사진 03</div>
+<div class="cut" data-picture-slot="" style="--x: 12.1vw; --y: 13.7vw; --px: -2.1vw; --py: 0.1vw; --r: 2deg; --w: 9vw; --a: 3 / 4; --mx: 15.2vw; --my: -8.2vw; --mr: 20deg; --za: 2; --zb: 13; --zc: 2; height: 100%; background: #6b625a; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #f9f9f8; --sx: 22.3vmin; --sy: 18.4vmin; --sz: 23.2vmin;">시공사진 04</div>
+<div class="cut" data-picture-slot="" style="--x: -4.3vw; --y: 16.2vw; --px: -1.6vw; --py: -1.7vw; --r: -3deg; --w: 10vw; --a: 1 / 1; --mx: 1.3vw; --my: 1.3vw; --mr: 3deg; --za: 10; --zb: 14; --zc: 5; height: 100%; background: #404040; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #f9f9f8; --sx: -39.2vmin; --sy: 14.4vmin; --sz: -5.5vmin;">시공사진 05</div>
+<div class="cut" data-picture-slot="" style="--x: -12.8vw; --y: 17.8vw; --px: 0.4vw; --py: 2.0vw; --r: 2deg; --w: 10vw; --a: 1 / 1; --mx: -4.1vw; --my: 0.9vw; --mr: -24deg; --za: 6; --zb: 4; --zc: 7; height: 100%; background: #33505f; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #f9f9f8; --sx: 35.5vmin; --sy: 10.2vmin; --sz: -18.1vmin;">시공사진 06</div>
+<div class="cut" data-picture-slot="" style="--x: -16.3vw; --y: 14.1vw; --px: -0.5vw; --py: -1.5vw; --r: 2deg; --w: 7vw; --a: 3 / 4; --mx: 5.8vw; --my: -1.3vw; --mr: -10deg; --za: 2; --zb: 7; --zc: 16; height: 100%; background: #57524c; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #f9f9f8; --sx: -11.3vmin; --sy: 6.1vmin; --sz: 33.6vmin;">시공사진 07</div>
+<div class="cut" data-picture-slot="" style="--x: -20.7vw; --y: 6.8vw; --px: -1.5vw; --py: -1.7vw; --r: 2deg; --w: 9vw; --a: 4 / 3; --mx: -8.1vw; --my: -5.8vw; --mr: 16deg; --za: 15; --zb: 12; --zc: 10; height: 100%; background: #2e2e2d; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #f9f9f8; --sx: -20.4vmin; --sy: 2.1vmin; --sz: -31.4vmin;">시공사진 08</div>
+<div class="cut extra" data-picture-slot="" style="--x: -29.8vw; --y: 1.4vw; --px: 2.0vw; --py: -0.3vw; --r: 8deg; --w: 7vw; --a: 16 / 10; --mx: 12.0vw; --my: 4.1vw; --mr: -12deg; --za: 3; --zb: 10; --zc: 16; height: 100%; background: #a9b3b9; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #f9f9f8; --sx: 41.5vmin; --sy: -2.1vmin; --sz: 12.2vmin;">시공사진 09</div>
+<div class="cut extra" data-picture-slot="" style="--x: -31.1vw; --y: -6.1vw; --px: 2.5vw; --py: -1.6vw; --r: 8deg; --w: 9vw; --a: 4 / 3; --mx: -10.7vw; --my: -2.8vw; --mr: 24deg; --za: 3; --zb: 4; --zc: 14; height: 100%; background: #d7d3cc; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #f9f9f8; --sx: -40.1vmin; --sy: -6.1vmin; --sz: 13.2vmin;">시공사진 10</div>
+<div class="cut extra" data-picture-slot="" style="--x: -12.5vw; --y: -14.7vw; --px: 0.7vw; --py: 1.5vw; --r: 5deg; --w: 8vw; --a: 4 / 5; --mx: 8.5vw; --my: 1.3vw; --mr: 21deg; --za: 14; --zb: 2; --zc: 3; height: 100%; background: #a9b3b9; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #f9f9f8; --sx: 17.8vmin; --sy: -10.2vmin; --sz: -30.4vmin;">시공사진 11</div>
+<div class="cut extra" data-picture-slot="" style="--x: -12.3vw; --y: -15.0vw; --px: -1.6vw; --py: 0.3vw; --r: 5deg; --w: 7vw; --a: 3 / 4; --mx: 3.0vw; --my: 1.4vw; --mr: -2deg; --za: 11; --zb: 11; --zc: 12; height: 100%; background: #d7d3cc; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #f9f9f8; --sx: 11.9vmin; --sy: -14.4vmin; --sz: 30.3vmin;">시공사진 12</div>
+<div class="cut extra" data-picture-slot="" style="--x: -5.5vw; --y: -14.0vw; --px: 2.0vw; --py: -1.2vw; --r: -3deg; --w: 6vw; --a: 4 / 3; --mx: 6.3vw; --my: -7.8vw; --mr: 13deg; --za: 3; --zb: 9; --zc: 16; height: 100%; background: #8f9aa1; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #f9f9f8; --sx: -31.6vmin; --sy: -18.4vmin; --sz: -14.6vmin;">시공사진 13</div>
+<div class="cut extra" data-picture-slot="" style="--x: 8.8vw; --y: -14.1vw; --px: 1.1vw; --py: 1.1vw; --r: 8deg; --w: 10vw; --a: 3 / 4; --mx: 6.9vw; --my: 7.0vw; --mr: -9deg; --za: 10; --zb: 15; --zc: 10; height: 100%; background: #c9ccce; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #f9f9f8; --sx: 31.4vmin; --sy: -22.5vmin; --sz: -5.5vmin;">시공사진 14</div>
+<div class="cut extra" data-picture-slot="" style="--x: 15.5vw; --y: -15.5vw; --px: 0.8vw; --py: 1.5vw; --r: 8deg; --w: 6vw; --a: 1 / 1; --mx: 3.5vw; --my: -0.1vw; --mr: -16deg; --za: 15; --zb: 12; --zc: 6; height: 100%; background: #8f9aa1; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #f9f9f8; --sx: -14.9vmin; --sy: -26.7vmin; --sz: 16.9vmin;">시공사진 15</div>
+<div class="cut extra" data-picture-slot="" style="--x: 22.6vw; --y: -8.3vw; --px: 2.3vw; --py: 0.5vw; --r: 4deg; --w: 10vw; --a: 3 / 4; --mx: -3.3vw; --my: 7.5vw; --mr: -0deg; --za: 10; --zb: 5; --zc: 8; height: 100%; background: #cfc8bd; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #f9f9f8; --sx: -2.0vmin; --sy: -30.7vmin; --sz: -12.3vmin;">시공사진 16</div>
+</div>
+</div>
+<div class="shade" aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none"></div>
+<div class="veil" style="position: absolute; inset: 0; background: #2F9DD9; pointer-events: none" aria-hidden="true"></div>
+<div class="depth" style="position: absolute; inset: 0; pointer-events: none; transition: transform 1.2s cubic-bezier(.16,.8,.24,1); transform: translate(0px, 0px)">
+<div class="logo" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none">
+<div style="height: calc(clamp(200px, 44vh, 440px) * 0.64); overflow: hidden">
+<img src="img/logo.svg" alt="4:2" style="display: block; height: clamp(200px, 44vh, 440px); width: auto; filter: brightness(0) invert(0.976)">
+</div>
+</div>
+</div>
+<div class="gdepth" aria-hidden="false" style="position: absolute; inset: 0; pointer-events: none; transition: transform 1.2s cubic-bezier(.16,.8,.24,1); transform: translate(0px, 0px)">
+<div class="glogo" role="img" aria-label="4:2" style="position: absolute; left: 50%; top: 50%; width: clamp(200px, 30vw, 420px); aspect-ratio: 370 / 150">
+<div class="sym s1" aria-hidden="true"></div>
+<div class="sym s2" aria-hidden="true"></div>
+<div class="sym s3" aria-hidden="true"></div>
+<div class="sym s4" aria-hidden="true"></div>
+<div class="sym s5" aria-hidden="true"></div>
+<div class="sym s6" aria-hidden="true"></div>
+<div class="sym s7" aria-hidden="true"></div>
+</div>
+</div>
+<div class="hcard" style="position: absolute; left: 50%; top: 50%; font-size: 1.4vmin; width: 30em; box-sizing: border-box; padding: 1.6em 1.6em 7em; margin-left: -15em; margin-top: -15em; background: #fbfaf7; transform-origin: 50% 42.4%; transform: scale(.34) rotate(6deg); box-shadow: 0 .6em 1.4em rgba(0,0,0,.25); z-index: 5">
+<div class="photo" style="width: 26.8em; height: 26.8em; background: #ffffff; display: flex; align-items: center; justify-content: center; overflow: hidden">
+<svg class="still" viewBox="0 0 1076 448" role="img" aria-label="Garage.423 4:2 로고" style="display: block; width: 80%; height: auto; overflow: visible">
+<defs>
+<mask id="g423still2" maskUnits="userSpaceOnUse" x="-80" y="-80" width="1236" height="608">
+<path class="wr" d="M335 30 L180 170 L25 315" fill="none" stroke="#ffffff" stroke-width="80" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.20s cubic-bezier(.4,0,.6,1) 0.00s both"></path>
+<path class="wr" d="M95 292 L250 262 L360 235 L600 180 L835 128" fill="none" stroke="#ffffff" stroke-width="70" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.30s cubic-bezier(.3,0,.9,1) 0.23s both"></path>
+<path class="wr" d="M468 118 L472 122" fill="none" stroke="#ffffff" stroke-width="95" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.04s cubic-bezier(0,0,1,1) 1.26s both"></path>
+<path class="wr" d="M586 106 L590 110" fill="none" stroke="#ffffff" stroke-width="95" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.04s cubic-bezier(0,0,1,1) 1.36s both"></path>
+<path class="wr" d="M538 303 L542 307" fill="none" stroke="#ffffff" stroke-width="95" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.04s cubic-bezier(0,0,1,1) 1.46s both"></path>
+<path class="wr" d="M830 130 L770 250 L700 365" fill="none" stroke="#ffffff" stroke-width="120" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.12s cubic-bezier(0,0,1,1) 0.53s both"></path>
+<path class="wr" d="M680 395 L850 355 L1055 318" fill="none" stroke="#ffffff" stroke-width="130" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.19s cubic-bezier(0,0,.35,1) 0.65s both"></path>
+<path d="M330 25 L318 200 L300 425" fill="none" stroke="#000000" stroke-width="175" stroke-linecap="round"></path>
+<path class="wr" d="M335 30 L180 170 L25 315" fill="none" stroke="#ffffff" stroke-width="50" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.20s cubic-bezier(.4,0,.6,1) 0.00s both"></path>
+<path class="wr" d="M95 292 L250 262 L360 235 L600 180 L835 128" fill="none" stroke="#ffffff" stroke-width="40" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.30s cubic-bezier(.3,0,.9,1) 0.23s both"></path>
+<path class="wr" d="M330 25 L318 200 L300 425" fill="none" stroke="#ffffff" stroke-width="170" stroke-linecap="round" stroke-linejoin="round" pathLength="1" style="animation: g423wr 0.22s cubic-bezier(.5,0,.35,1) 0.94s both"></path>
+</mask>
+</defs>
+<g>
+<image href="img/logo-symbol.png" x="0" y="0" width="1076" height="448" mask="url(#g423still2)"></image>
+</g>
+</svg>
+</div>
+</div>
+<p class="scrolltext" style="position: absolute; left: 50%; top: 50%; z-index: 3; width: min(880px, 86vw); margin: 0; text-align: center; font-family: 'Pretendard', 'Noto Sans KR', sans-serif; font-weight: 400; font-size: clamp(14px, 1.25vw, 18px); line-height: 1.8; color: #8a8a87; word-break: keep-all; pointer-events: none">우리는 흘러가는 시간들 속에서<br>저마다의 이야기를 발견하고, 이야기의 가치를 남깁니다.</p>
+</header>
+</div>
+</div>
+<template id="tpl-project">
+<div class="post __KIND__" style="transform-origin: __ORIGIN__; --clip-from: __CLIP__; position: fixed; inset: 0; z-index: 90; background: #ffffff; overflow-y: auto; scroll-snap-type: y proximity; color: #171717; font-family: 'Pretendard', 'Noto Sans KR', sans-serif">
+<button type="button" data-close="" aria-label="닫기" style="position: fixed; top: 22px; right: clamp(16px, 3vw, 40px); z-index: 95; width: 44px; height: 44px; border-radius: 9999px; border: 1px solid #d6d6d3; background: rgba(255,255,255,0.85); color: #3a3a3a; font-size: 20px; line-height: 1">×</button>
+<div class="post-hero" style="position: relative; overflow: hidden; transform-origin: __OPX__; background: #ffffff">
+<div style="display: flex; flex-direction: column; gap: clamp(10px, 1.4vw, 18px); padding: clamp(10px, 1.4vw, 18px); box-sizing: border-box">
+__SLOTS__
+</div>
+</div>
+<div class="post-body" style="max-width: 1280px; margin: 0 auto; padding: clamp(10px, 1.4vw, 18px) clamp(10px, 1.4vw, 18px) 120px; display: flex; flex-direction: column; gap: clamp(48px, 7vw, 88px)">
+<div style="display: flex; flex-wrap: wrap; gap: clamp(32px, 6vw, 80px); padding: clamp(24px, 4vw, 56px) clamp(10px, 3vw, 40px) 0">
+<div style="flex: 1 1 280px; max-width: 380px; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.12em; color: #8a8a87">PROJECT __NO__</p>
+<h2 style="margin: 0; font-size: clamp(28px, 3vw, 40px); line-height: 1.3; font-weight: 600">__TITLE__</h2>
+<div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6e6e3"><p style="margin: 0; width: 72px; font-size: 13px; color: #8a8a87">위치</p><p style="margin: 0; font-size: 14px; color: #333331">__LOC__</p></div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6e6e3"><p style="margin: 0; width: 72px; font-size: 13px; color: #8a8a87">공간</p><p style="margin: 0; font-size: 14px; color: #333331">__SPACE__</p></div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6e6e3"><p style="margin: 0; width: 72px; font-size: 13px; color: #8a8a87">면적</p><p style="margin: 0; font-size: 14px; color: #333331">__AREA__</p></div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #e6e6e3"><p style="margin: 0; width: 72px; font-size: 13px; color: #8a8a87">기간</p><p style="margin: 0; font-size: 14px; color: #333331">__PERIOD__</p></div>
+</div>
+</div>
+<div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px; font-size: 15px; line-height: 2; color: #333331; word-break: keep-all">
+__TEXT__
+</div>
+</div>
+<button type="button" data-close="" style="align-self: center; padding: 14px 28px; border: 1px solid #3a3a3a; border-radius: 4px; background: transparent; color: #3a3a3a; font-size: 13px; letter-spacing: 0.08em">← 목록으로</button>
+</div>
+</div>
+</template>
+<template id="tpl-about">
+<div class="post __KIND__" style="transform-origin: __ORIGIN__; --clip-from: __CLIP__; position: fixed; inset: 0; z-index: 90; background: #ffffff; overflow-y: auto; scroll-snap-type: y proximity; color: #171717; font-family: 'Pretendard', 'Noto Sans KR', sans-serif">
+<button type="button" data-close="" aria-label="닫기" style="position: fixed; top: 22px; right: clamp(16px, 3vw, 40px); z-index: 95; width: 44px; height: 44px; border-radius: 9999px; border: 1px solid #d6d6d3; background: rgba(255,255,255,0.85); color: #3a3a3a; font-size: 20px; line-height: 1">×</button>
+<div class="post-body">
+__ABOUT__
+</div>
+</div>
+</template>
+<template id="tpl-about-body">
+<div class="g423-about-root" style="background: #ffffff; font-family: 'Pretendard', 'Noto Sans KR', sans-serif; color: #3a3a3a">
+<section id="g423-about" style="position: relative; height: 100vh">
+<div id="g423-stage" style="position: sticky; top: 0; height: 100vh; overflow: hidden; perspective: 3400px; perspective-origin: 50% 45%">
+<div id="g423-spin" style="position: absolute; inset: 0; transform-style: preserve-3d; will-change: transform">
+<div id="g423-book" style="position: absolute; left: 50%; top: 50%; width: min(94vw, calc(min(100vh, 900px) * 0.94 * 1800 / 1715)); aspect-ratio: 1800 / 1715; transform: translate(-50%, -50%); transform-style: preserve-3d; will-change: transform; --gap: 2.1px">
+<div id="g423-sh0" style="position: absolute; inset: 0; backface-visibility: visible; background: rgba(247, 247, 244, 0.42); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform-origin: 0 50%; will-change: transform, opacity"><img src="img/booklet-27.webp" alt="" draggable="false" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block; user-select: none"><div id="g423-shd0" style="position: absolute; inset: 0; pointer-events: none; opacity: 0; background: linear-gradient(90deg, rgba(0,0,0,0.22), rgba(0,0,0,0.04) 35%, rgba(255,255,255,0.18) 70%, rgba(0,0,0,0.08))"></div></div>
+<div id="g423-sh1" style="position: absolute; inset: 0; backface-visibility: visible; background: rgba(247, 247, 244, 0.42); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform-origin: 0 50%; will-change: transform, opacity"><img src="img/booklet-28.webp" alt="" draggable="false" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block; user-select: none"><div id="g423-shd1" style="position: absolute; inset: 0; pointer-events: none; opacity: 0; background: linear-gradient(90deg, rgba(0,0,0,0.22), rgba(0,0,0,0.04) 35%, rgba(255,255,255,0.18) 70%, rgba(0,0,0,0.08))"></div></div>
+<div id="g423-sh2" style="position: absolute; inset: 0; backface-visibility: visible; background: rgba(247, 247, 244, 0.42); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform-origin: 0 50%; will-change: transform, opacity"><img src="img/booklet-29.webp" alt="" draggable="false" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block; user-select: none"><div id="g423-shd2" style="position: absolute; inset: 0; pointer-events: none; opacity: 0; background: linear-gradient(90deg, rgba(0,0,0,0.22), rgba(0,0,0,0.04) 35%, rgba(255,255,255,0.18) 70%, rgba(0,0,0,0.08))"></div></div>
+<div id="g423-sh3" style="position: absolute; inset: 0; backface-visibility: visible; background: rgba(247, 247, 244, 0.42); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform-origin: 0 50%; will-change: transform, opacity"><img src="img/booklet-30.webp" alt="" draggable="false" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block; user-select: none"><div id="g423-shd3" style="position: absolute; inset: 0; pointer-events: none; opacity: 0; background: linear-gradient(90deg, rgba(0,0,0,0.22), rgba(0,0,0,0.04) 35%, rgba(255,255,255,0.18) 70%, rgba(0,0,0,0.08))"></div></div>
+<div id="g423-sh4" style="position: absolute; inset: 0; backface-visibility: visible; background: rgba(247, 247, 244, 0.42); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform-origin: 0 50%; will-change: transform, opacity"><img src="img/booklet-31.webp" alt="" draggable="false" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block; user-select: none"><div id="g423-shd4" style="position: absolute; inset: 0; pointer-events: none; opacity: 0; background: linear-gradient(90deg, rgba(0,0,0,0.22), rgba(0,0,0,0.04) 35%, rgba(255,255,255,0.18) 70%, rgba(0,0,0,0.08))"></div></div>
+<div id="g423-sh5" style="position: absolute; inset: 0; backface-visibility: visible; transform-origin: 0 50%; will-change: transform, opacity"><img src="img/booklet-32.webp" alt="" draggable="false" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block; user-select: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -0.167)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -0.333)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -0.500)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -0.667)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -0.833)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -1.167)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -1.333)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -1.500)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -1.667)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -1.833)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -2.167)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -2.333)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -2.500)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -2.667)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -2.833)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -3.167)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -3.333)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -3.500)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -3.667)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -3.833)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -4.167)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -4.333)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -4.500)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -4.667)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -4.833)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -5.167)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -5.333)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -5.500)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -5.667)); pointer-events: none"></div>
+<div class="g423fill" style="position: absolute; inset: 0; background: rgba(246, 246, 243, 0.07); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05); transform: translateZ(calc(var(--gap) * -5.833)); pointer-events: none"></div>
+<div id="g423-back" style="position: absolute; inset: 0; transform: translateZ(calc(var(--gap) * -6)); transform-style: preserve-3d; pointer-events: none"><div style="position: absolute; inset: 0; background: #f2f2ef; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06); backface-visibility: hidden"></div><div style="position: absolute; inset: 0; background: #f2f2ef; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06); backface-visibility: hidden; transform: rotateY(180deg)"><div style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center"><span style="font-family: 'PretendardXB', 'Pretendard', sans-serif; font-weight: 800; font-size: clamp(18px, 2vw, 26px); letter-spacing: -0.02em; color: #F04B36">423</span></div><div style="position: absolute; inset: 0; transform: scaleX(-1)"><svg class="g423th" viewBox="0 0 100 100" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none"><g fill="none" style="stroke-linecap: round; stroke-linejoin: round"><g style="stroke: rgba(60,10,0,0.16); stroke-width: 5px"><line x1="1.8" y1="15" x2="1.8" y2="50"></line><line x1="1.8" y1="50" x2="1.8" y2="85"></line><line x1="0" y1="15" x2="1.8" y2="15"></line><line x1="0" y1="50" x2="1.8" y2="50"></line><line x1="0" y1="85" x2="1.8" y2="85"></line></g><g style="stroke: #b02e1c; stroke-width: 3.8px"><line x1="1.8" y1="15" x2="1.8" y2="50"></line><line x1="1.8" y1="50" x2="1.8" y2="85"></line><line x1="0" y1="15" x2="1.8" y2="15"></line><line x1="0" y1="50" x2="1.8" y2="50"></line><line x1="0" y1="85" x2="1.8" y2="85"></line></g><g style="stroke: #F04B36; stroke-width: 2.7px"><line x1="1.8" y1="15" x2="1.8" y2="50"></line><line x1="1.8" y1="50" x2="1.8" y2="85"></line><line x1="0" y1="15" x2="1.8" y2="15"></line><line x1="0" y1="50" x2="1.8" y2="50"></line><line x1="0" y1="85" x2="1.8" y2="85"></line></g><g style="stroke: #ff8a78; stroke-width: 1.1px; stroke-dasharray: 2 3"><line x1="1.8" y1="15" x2="1.8" y2="50"></line><line x1="1.8" y1="50" x2="1.8" y2="85"></line><line x1="0" y1="15" x2="1.8" y2="15"></line><line x1="0" y1="50" x2="1.8" y2="50"></line><line x1="0" y1="85" x2="1.8" y2="85"></line></g><g style="stroke: rgba(255,255,255,0.65); stroke-width: 0.5px; stroke-dasharray: 1.2 3.8"><line x1="1.8" y1="15" x2="1.8" y2="50"></line><line x1="1.8" y1="50" x2="1.8" y2="85"></line><line x1="0" y1="15" x2="1.8" y2="15"></line><line x1="0" y1="50" x2="1.8" y2="50"></line><line x1="0" y1="85" x2="1.8" y2="85"></line></g></g></svg></div></div></div>
+<div id="g423-spine" style="position: absolute; left: 0; top: 0; width: calc(var(--gap) * 6); height: 100%; background: linear-gradient(90deg, rgba(0,0,0,0.06), rgba(0,0,0,0) 30%, rgba(0,0,0,0) 70%, rgba(0,0,0,0.08)), repeating-linear-gradient(90deg, #e9e9e5 0 1px, #f7f7f4 1px 3px); transform-origin: 0 50%; transform: rotateY(90deg); pointer-events: none"><svg class="g423th" viewBox="0 0 12 100" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%"><g fill="none" style="stroke-linecap: round; stroke-linejoin: round"><g style="stroke: rgba(60,10,0,0.16); stroke-width: 5px"><line x1="0" y1="15" x2="12" y2="15"></line><line x1="0" y1="50" x2="12" y2="50"></line><line x1="0" y1="85" x2="12" y2="85"></line></g><g style="stroke: #b02e1c; stroke-width: 3.8px"><line x1="0" y1="15" x2="12" y2="15"></line><line x1="0" y1="50" x2="12" y2="50"></line><line x1="0" y1="85" x2="12" y2="85"></line></g><g style="stroke: #F04B36; stroke-width: 2.7px"><line x1="0" y1="15" x2="12" y2="15"></line><line x1="0" y1="50" x2="12" y2="50"></line><line x1="0" y1="85" x2="12" y2="85"></line></g><g style="stroke: #ff8a78; stroke-width: 1.1px; stroke-dasharray: 2 3"><line x1="0" y1="15" x2="12" y2="15"></line><line x1="0" y1="50" x2="12" y2="50"></line><line x1="0" y1="85" x2="12" y2="85"></line></g><g style="stroke: rgba(255,255,255,0.65); stroke-width: 0.5px; stroke-dasharray: 1.2 3.8"><line x1="0" y1="15" x2="12" y2="15"></line><line x1="0" y1="50" x2="12" y2="50"></line><line x1="0" y1="85" x2="12" y2="85"></line></g></g></svg></div>
+<div id="g423-thread" style="position: absolute; inset: 0; transform-style: preserve-3d; pointer-events: none"><div style="position: absolute; inset: 0; transform: translateZ(0.6px)"><svg class="g423th" viewBox="0 0 100 100" preserveAspectRatio="none" style="position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none"><g fill="none" style="stroke-linecap: round; stroke-linejoin: round"><g style="stroke: rgba(60,10,0,0.16); stroke-width: 5px"><line x1="1.8" y1="15" x2="1.8" y2="50"></line><line x1="1.8" y1="50" x2="1.8" y2="85"></line><line x1="0" y1="15" x2="1.8" y2="15"></line><line x1="0" y1="50" x2="1.8" y2="50"></line><line x1="0" y1="85" x2="1.8" y2="85"></line></g><g style="stroke: #b02e1c; stroke-width: 3.8px"><line x1="1.8" y1="15" x2="1.8" y2="50"></line><line x1="1.8" y1="50" x2="1.8" y2="85"></line><line x1="0" y1="15" x2="1.8" y2="15"></line><line x1="0" y1="50" x2="1.8" y2="50"></line><line x1="0" y1="85" x2="1.8" y2="85"></line></g><g style="stroke: #F04B36; stroke-width: 2.7px"><line x1="1.8" y1="15" x2="1.8" y2="50"></line><line x1="1.8" y1="50" x2="1.8" y2="85"></line><line x1="0" y1="15" x2="1.8" y2="15"></line><line x1="0" y1="50" x2="1.8" y2="50"></line><line x1="0" y1="85" x2="1.8" y2="85"></line></g><g style="stroke: #ff8a78; stroke-width: 1.1px; stroke-dasharray: 2 3"><line x1="1.8" y1="15" x2="1.8" y2="50"></line><line x1="1.8" y1="50" x2="1.8" y2="85"></line><line x1="0" y1="15" x2="1.8" y2="15"></line><line x1="0" y1="50" x2="1.8" y2="50"></line><line x1="0" y1="85" x2="1.8" y2="85"></line></g><g style="stroke: rgba(255,255,255,0.65); stroke-width: 0.5px; stroke-dasharray: 1.2 3.8"><line x1="1.8" y1="15" x2="1.8" y2="50"></line><line x1="1.8" y1="50" x2="1.8" y2="85"></line><line x1="0" y1="15" x2="1.8" y2="15"></line><line x1="0" y1="50" x2="1.8" y2="50"></line><line x1="0" y1="85" x2="1.8" y2="85"></line></g></g></svg></div><div id="g423-tail" style="position: absolute; left: 0; top: 0; width: 0; height: 0; transform-style: preserve-3d"></div></div>
+</div>
+</div>
+<p id="g423-hint" style="position: absolute; left: 50%; bottom: 7%; transform: translateX(-50%); margin: 0; font-size: 13px; letter-spacing: 0.08em; color: #9a9a97; pointer-events: none; transition: opacity .6s ease">눌러서 펼쳐보기</p>
+<p id="g423-hint2" style="position: absolute; left: 50%; bottom: 3.5%; transform: translateX(-50%); margin: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 13px; letter-spacing: 0.08em; color: #9a9a97; pointer-events: none; opacity: 0; transition: opacity .6s ease; z-index: 30">스크롤해서 넘겨보기<span class="g423bob" style="font-size: 15px">↓</span></p>
+<div id="g423-logotxt" style="position: absolute; left: 54%; top: 50%; width: min(540px, 40vw); transform: translateY(-50%); opacity: 0; pointer-events: none; color: #3a3a3a; word-break: keep-all">
+<p style="margin: 0 0 22px; font-size: 16px; line-height: 1.9">423은 숫자 4와 2, 그리고 그 사이에 놓인 3으로 이루어져 있습니다.</p>
+<p style="margin: 0 0 22px; font-size: 16px; line-height: 1.9">2는 지나온 과거를, 4는 다가올 미래를 의미하며, 그 사이의 3은 지금 우리가 서 있는 현재를 나타냅니다.<br>4는 ‘사’, 2는 ‘이’로 읽힙니다. 두 숫자를 이어 읽으면 ‘사이’가 되고, 그 사이에 놓인 3은 과거와 미래를 연결하는 현재의 지점이 됩니다.</p>
+<p style="margin: 0 0 22px; font-size: 16px; line-height: 1.9">어제의 기록이 오늘의 선택에 닿고, 오늘의 선택이 내일을 만들어가듯, 과거와 현재 그리고 미래는 서로 단절되지 않은 채 하나의 흐름으로 이어집니다.</p>
+<p style="margin: 0 0 0px; font-size: 16px; line-height: 1.9">423에는 이처럼 지나온 시간과 앞으로의 이야기가 현재를 통해 이어진다는 의미가 담겨 있습니다.</p>
+</div>
+<div id="g423-garagetxt" style="position: absolute; left: 50%; top: 50%; width: min(620px, 84vw); transform: translate(-50%, -50%); opacity: 0; pointer-events: none; color: #3a3a3a; word-break: keep-all">
+<p style="margin: 0 0 22px; font-size: 16px; line-height: 1.9">오래된 물건과 지나온 시간이 쌓여 있는 곳.<br>누군가에게는 잊힌 공간일지 모르지만, 수많은 시작은 바로 그런 곳에서 비롯되었습니다.<br>작은 차고에서 시작된 아이디어가 세상을 바꾸기도 했듯, 차고는 아직 이름 붙지 않은 가능성이 처음 모습을 드러내는 공간이었습니다.</p>
+<p style="margin: 0 0 0px; font-size: 16px; line-height: 1.9">우리는 시작의 배경보다 세상을 일깨울 가치가 탄생하는 순간에 주목했습니다.<br>빛나지 않는 시작에도 가치가 있습니다. 아직 발견되지 않았을 뿐, 모든 가능성에는 저마다의 이야기가 담겨 있습니다.<br>우리는 수많은 시작의 순간이 모이고, 저마다의 가치가 발견되고 기록되는 공간을 만들고자 합니다.<br>그것이 우리가 Garage라는 이름에 담은 의미입니다.</p>
+</div>
+</div>
+</section>
+<section id="g423-services" style="position: relative; height: 180vh">
+<div id="g423-scn" style="position: sticky; top: 0; height: 100vh; overflow: hidden">
+<div id="g423-pan1" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; opacity: 0; will-change: opacity, filter, transform"><div style="width: 100%; max-width: 1180px; padding: 0 clamp(20px, 5vw, 48px); box-sizing: border-box">
+<h2 id="g423-svc" style="margin: 0 0 clamp(8px, 1.4vh, 16px); min-height: 1.1em; font-size: clamp(34px, 5.6vh, 64px); line-height: 1.1; font-weight: 600; letter-spacing: -0.06em; color: #3a3a3a">What we do</h2>
+<p style="margin: 0 0 clamp(14px, 2.6vh, 30px); max-width: 640px; font-size: 14.5px; line-height: 1.85; color: #8a8a87; word-break: keep-all">Garage.423는 공간의 시작부터 완성까지 함께합니다. 실측과 설계로 공간의 뼈대를 세우고, 디자인과 인테리어로 쓰임과 분위기를 채우며, 브랜딩과 홈스타일링으로 그 안에 담길 이야기를 완성합니다.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); column-gap: clamp(16px, 2vw, 28px)"><li class="g423rev g423svc" style="display: flex; flex-direction: column; gap: 8px; padding: clamp(8px, 1.4vh, 16px) 0"><span style="font-size: clamp(20px, 2.9vh, 32px); line-height: 1.2; font-weight: 600; letter-spacing: -0.03em; color: #2a2a2a">인테리어</span><span style="font-size: 13px; letter-spacing: 0.06em; color: #a3a3a0">Interior</span></li><li class="g423rev g423svc" style="display: flex; flex-direction: column; gap: 8px; padding: clamp(8px, 1.4vh, 16px) 0"><span style="font-size: clamp(20px, 2.9vh, 32px); line-height: 1.2; font-weight: 600; letter-spacing: -0.03em; color: #2a2a2a">설계</span><span style="font-size: 13px; letter-spacing: 0.06em; color: #a3a3a0">Architectural Plan</span></li><li class="g423rev g423svc" style="display: flex; flex-direction: column; gap: 8px; padding: clamp(8px, 1.4vh, 16px) 0"><span style="font-size: clamp(20px, 2.9vh, 32px); line-height: 1.2; font-weight: 600; letter-spacing: -0.03em; color: #2a2a2a">디자인</span><span style="font-size: 13px; letter-spacing: 0.06em; color: #a3a3a0">Design</span></li><li class="g423rev g423svc" style="display: flex; flex-direction: column; gap: 8px; padding: clamp(8px, 1.4vh, 16px) 0"><span style="font-size: clamp(20px, 2.9vh, 32px); line-height: 1.2; font-weight: 600; letter-spacing: -0.03em; color: #2a2a2a">브랜딩</span><span style="font-size: 13px; letter-spacing: 0.06em; color: #a3a3a0">Branding</span></li><li class="g423rev g423svc" style="display: flex; flex-direction: column; gap: 8px; padding: clamp(8px, 1.4vh, 16px) 0"><span style="font-size: clamp(20px, 2.9vh, 32px); line-height: 1.2; font-weight: 600; letter-spacing: -0.03em; color: #2a2a2a">홈스타일링</span><span style="font-size: 13px; letter-spacing: 0.06em; color: #a3a3a0">Home Styling</span></li></ul>
+<div style="height: clamp(28px, 6vh, 72px)"></div>
+<h2 id="g423-wwd" style="margin: 0 0 clamp(12px, 2.4vh, 28px); min-height: 1.1em; font-size: clamp(34px, 5.6vh, 64px); line-height: 1.1; font-weight: 600; letter-spacing: -0.06em; color: #3a3a3a">Project Process</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: clamp(14px, 2.4vh, 30px) clamp(32px, 4vw, 56px); align-items: start">
+<article class="g423step g423rev" tabindex="0" style="outline: none"><div style="font-size: clamp(34px, 5vh, 60px); line-height: 1; font-weight: 800; letter-spacing: -0.03em; color: #3a3a3a; -webkit-text-stroke: 0.035em #3a3a3a; paint-order: stroke fill">01</div><h3 style="margin: clamp(6px, 1vh, 12px) 0 0; font-size: clamp(15px, 2vh, 19px); line-height: 1.5; font-weight: 600; color: #2a2a2a; word-break: keep-all">사전 설문조사<span style="color: #b5b5b2; font-weight: 400; font-size: 15px"> · 온라인</span></h3><div class="g423body"><div style="overflow: hidden"><div style="padding-top: 12px; display: flex; flex-direction: column; gap: 2px; font-size: 14.5px; line-height: 1.75; color: #a3a3a0; word-break: keep-all"><p style="margin: 0">의뢰인 기본 정보 및 공사 예정지 확인</p><p style="margin: 0">도면, 면적, 층수 등 공간 현황 파악</p><p style="margin: 0">희망 공사 내용, 디자인 방향 및 예산 확인</p></div></div></div></article>
+<article class="g423step g423rev" tabindex="0" style="outline: none"><div style="font-size: clamp(34px, 5vh, 60px); line-height: 1; font-weight: 800; letter-spacing: -0.03em; color: #3a3a3a; -webkit-text-stroke: 0.035em #3a3a3a; paint-order: stroke fill">02</div><h3 style="margin: clamp(6px, 1vh, 12px) 0 0; font-size: clamp(15px, 2vh, 19px); line-height: 1.5; font-weight: 600; color: #2a2a2a; word-break: keep-all">1차 미팅<span style="color: #b5b5b2; font-weight: 400; font-size: 15px"> · 대면</span></h3><div class="g423body"><div style="overflow: hidden"><div style="padding-top: 12px; display: flex; flex-direction: column; gap: 2px; font-size: 14.5px; line-height: 1.75; color: #a3a3a0; word-break: keep-all"><p style="margin: 0">고객 요구사항 및 디자인 방향 협의</p><p style="margin: 0">디자인 레퍼런스 검토</p><p style="margin: 0">공간 레이아웃 및 공사 범위 논의</p></div></div></div></article>
+<article class="g423step g423rev" tabindex="0" style="outline: none"><div style="font-size: clamp(34px, 5vh, 60px); line-height: 1; font-weight: 800; letter-spacing: -0.03em; color: #3a3a3a; -webkit-text-stroke: 0.035em #3a3a3a; paint-order: stroke fill">03</div><h3 style="margin: clamp(6px, 1vh, 12px) 0 0; font-size: clamp(15px, 2vh, 19px); line-height: 1.5; font-weight: 600; color: #2a2a2a; word-break: keep-all">현장 실측 및 1차 제안서 작성</h3><div class="g423body"><div style="overflow: hidden"><div style="padding-top: 12px; display: flex; flex-direction: column; gap: 2px; font-size: 14.5px; line-height: 1.75; color: #a3a3a0; word-break: keep-all"><p style="margin: 0">현장 방문 및 실측</p><p style="margin: 0">기본 계획도면 작성</p><p style="margin: 0">디자인 콘셉트 및 레이아웃 구체화</p><p style="margin: 0">3D 모델링 제작</p><p style="margin: 0">1차 제안서 및 가견적서 준비</p></div></div></div></article>
+<article class="g423step g423rev" tabindex="0" style="outline: none"><div style="font-size: clamp(34px, 5vh, 60px); line-height: 1; font-weight: 800; letter-spacing: -0.03em; color: #3a3a3a; -webkit-text-stroke: 0.035em #3a3a3a; paint-order: stroke fill">04</div><h3 style="margin: clamp(6px, 1vh, 12px) 0 0; font-size: clamp(15px, 2vh, 19px); line-height: 1.5; font-weight: 600; color: #2a2a2a; word-break: keep-all">2차 미팅<span style="color: #b5b5b2; font-weight: 400; font-size: 15px"> · 대면 또는 비대면</span></h3><div class="g423body"><div style="overflow: hidden"><div style="padding-top: 12px; display: flex; flex-direction: column; gap: 2px; font-size: 14.5px; line-height: 1.75; color: #a3a3a0; word-break: keep-all"><p style="margin: 0">1차 제안서 및 3D 모델링 발표</p><p style="margin: 0">공간별 디자인 및 레이아웃 설명</p><p style="margin: 0">가견적서 전달 및 예상 공사비 안내</p><p style="margin: 0">고객 의견 수렴 및 수정사항 협의</p></div></div></div></article>
+<article class="g423step g423rev" tabindex="0" style="outline: none"><div style="font-size: clamp(34px, 5vh, 60px); line-height: 1; font-weight: 800; letter-spacing: -0.03em; color: #3a3a3a; -webkit-text-stroke: 0.035em #3a3a3a; paint-order: stroke fill">05</div><h3 style="margin: clamp(6px, 1vh, 12px) 0 0; font-size: clamp(15px, 2vh, 19px); line-height: 1.5; font-weight: 600; color: #2a2a2a; word-break: keep-all">디자인 수정 및 2차 제안서 작성</h3><div class="g423body"><div style="overflow: hidden"><div style="padding-top: 12px; display: flex; flex-direction: column; gap: 2px; font-size: 14.5px; line-height: 1.75; color: #a3a3a0; word-break: keep-all"><p style="margin: 0">2차 미팅 내용 반영</p><p style="margin: 0">계획도면 및 3D 모델링 수정</p><p style="margin: 0">주요 마감재 선정 및 디자인 보완</p><p style="margin: 0">2차 제안서 및 상세 견적서 작성</p></div></div></div></article>
+<article class="g423step g423rev" tabindex="0" style="outline: none"><div style="font-size: clamp(34px, 5vh, 60px); line-height: 1; font-weight: 800; letter-spacing: -0.03em; color: #3a3a3a; -webkit-text-stroke: 0.035em #3a3a3a; paint-order: stroke fill">06</div><h3 style="margin: clamp(6px, 1vh, 12px) 0 0; font-size: clamp(15px, 2vh, 19px); line-height: 1.5; font-weight: 600; color: #2a2a2a; word-break: keep-all">3차 미팅<span style="color: #b5b5b2; font-weight: 400; font-size: 15px"> · 대면</span></h3><div class="g423body"><div style="overflow: hidden"><div style="padding-top: 12px; display: flex; flex-direction: column; gap: 2px; font-size: 14.5px; line-height: 1.75; color: #a3a3a0; word-break: keep-all"><p style="margin: 0">2차 제안서 및 상세 견적서 전달</p><p style="margin: 0">최종 디자인 및 공사비 협의</p><p style="margin: 0">공사 일정 및 계약 조건 검토</p><p style="margin: 0">계약 진행 여부 결정</p></div></div></div></article>
+<article class="g423step g423rev" tabindex="0" style="outline: none"><div style="font-size: clamp(34px, 5vh, 60px); line-height: 1; font-weight: 800; letter-spacing: -0.03em; color: #3a3a3a; -webkit-text-stroke: 0.035em #3a3a3a; paint-order: stroke fill">07</div><h3 style="margin: clamp(6px, 1vh, 12px) 0 0; font-size: clamp(15px, 2vh, 19px); line-height: 1.5; font-weight: 600; color: #2a2a2a; word-break: keep-all">계약 체결 및 시공 준비</h3><div class="g423body"><div style="overflow: hidden"><div style="padding-top: 12px; display: flex; flex-direction: column; gap: 2px; font-size: 14.5px; line-height: 1.75; color: #a3a3a0; word-break: keep-all"><p style="margin: 0">공사 계약서 작성</p><p style="margin: 0">최종 마감재 및 시공 범위 확정</p><p style="margin: 0">실시설계 및 상세 시공도면 작성</p><p style="margin: 0">공정표 수립 및 자재 발주</p></div></div></div></article>
+<article class="g423step g423rev" tabindex="0" style="outline: none"><div style="font-size: clamp(34px, 5vh, 60px); line-height: 1; font-weight: 800; letter-spacing: -0.03em; color: #3a3a3a; -webkit-text-stroke: 0.035em #3a3a3a; paint-order: stroke fill">08</div><h3 style="margin: clamp(6px, 1vh, 12px) 0 0; font-size: clamp(15px, 2vh, 19px); line-height: 1.5; font-weight: 600; color: #2a2a2a; word-break: keep-all">철거 및 본공사</h3><div class="g423body"><div style="overflow: hidden"><div style="padding-top: 12px; display: flex; flex-direction: column; gap: 2px; font-size: 14.5px; line-height: 1.75; color: #a3a3a0; word-break: keep-all"><p style="margin: 0">기존 시설 철거</p><p style="margin: 0">공정별 시공 진행</p><p style="margin: 0">현장 관리 및 공사 일정 조율</p><p style="margin: 0">공사 진행 상황 공유 및 기록</p></div></div></div></article>
+<article class="g423step g423rev" tabindex="0" style="outline: none"><div style="font-size: clamp(34px, 5vh, 60px); line-height: 1; font-weight: 800; letter-spacing: -0.03em; color: #3a3a3a; -webkit-text-stroke: 0.035em #3a3a3a; paint-order: stroke fill">09</div><h3 style="margin: clamp(6px, 1vh, 12px) 0 0; font-size: clamp(15px, 2vh, 19px); line-height: 1.5; font-weight: 600; color: #2a2a2a; word-break: keep-all">준공 및 인계</h3><div class="g423body"><div style="overflow: hidden"><div style="padding-top: 12px; display: flex; flex-direction: column; gap: 2px; font-size: 14.5px; line-height: 1.75; color: #a3a3a0; word-break: keep-all"><p style="margin: 0">공사 완료 후 최종 점검</p><p style="margin: 0">하자 및 보완사항 확인</p><p style="margin: 0">고객 검수 및 공간 인계</p><p style="margin: 0">사후관리 및 하자보수 안내</p></div></div></div></article>
+</div>
+</div></div>
+<p id="g423-foot" style="position: absolute; left: 0; right: 0; bottom: clamp(14px, 3vh, 30px); margin: 0; text-align: center; font-size: 12px; letter-spacing: 0.14em; color: #9a9a97; opacity: 0; pointer-events: none">Garage.423 &nbsp;·&nbsp; 인테리어 디자인 · 브랜딩</p>
+</div>
+</section>
+</div>
+</template>
+<script>
+class DCLogic { constructor(props) { this.props = props || {}; this.state = {}; } setState(o) { Object.assign(this.state, o || {}); } }
+class AboutComponent extends DCLogic {
+  componentDidMount() {
+    this.cur = 0; this.target = 0; this.raf = 0;
+    const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\n/g, '<br>');
+    const mkTyper = (id) => {
+      const box = document.getElementById(id);
+      if (!box) return null;
+      const ps = Array.from(box.querySelectorAll('p'));
+      const texts = ({"g423-logotxt": ["423은 숫자 4와 2, 그리고 그 사이에 놓인 3으로 이루어져 있습니다.", "2는 지나온 과거를, 4는 다가올 미래를 의미하며, 그 사이의 3은 지금 우리가 서 있는 현재를 나타냅니다.\n4는 ‘사’, 2는 ‘이’로 읽힙니다. 두 숫자를 이어 읽으면 ‘사이’가 되고, 그 사이에 놓인 3은 과거와 미래를 연결하는 현재의 지점이 됩니다.", "어제의 기록이 오늘의 선택에 닿고, 오늘의 선택이 내일을 만들어가듯, 과거와 현재 그리고 미래는 서로 단절되지 않은 채 하나의 흐름으로 이어집니다.", "423에는 이처럼 지나온 시간과 앞으로의 이야기가 현재를 통해 이어진다는 의미가 담겨 있습니다."], "g423-garagetxt": ["오래된 물건과 지나온 시간이 쌓여 있는 곳.\n누군가에게는 잊힌 공간일지 모르지만, 수많은 시작은 바로 그런 곳에서 비롯되었습니다.\n작은 차고에서 시작된 아이디어가 세상을 바꾸기도 했듯, 차고는 아직 이름 붙지 않은 가능성이 처음 모습을 드러내는 공간이었습니다.", "우리는 시작의 배경보다 세상을 일깨울 가치가 탄생하는 순간에 주목했습니다.\n빛나지 않는 시작에도 가치가 있습니다. 아직 발견되지 않았을 뿐, 모든 가능성에는 저마다의 이야기가 담겨 있습니다.\n우리는 수많은 시작의 순간이 모이고, 저마다의 가치가 발견되고 기록되는 공간을 만들고자 합니다.\n그것이 우리가 Garage라는 이름에 담은 의미입니다."]})[id] || [];
+      const ty = { ps, texts, on: false, n: -1, timer: 0 };
+      ty.draw = (n) => {
+        let left = n, caretDone = false;
+        ps.forEach((el, i) => {
+          const t = texts[i];
+          const k = Math.max(0, Math.min(t.length, left));
+          left -= t.length;
+          let caret = '';
+          if (!caretDone && (k < t.length || i === ps.length - 1)) { caret = '<span class="g423caret">|</span>'; caretDone = true; }
+          el.innerHTML = esc(t.slice(0, k)) + caret + '<span style="opacity: 0">' + esc(t.slice(k)) + '</span>';
+        });
+      };
+      ty.start = () => {
+        if (ty.on) return; ty.on = true;
+        const total = texts.reduce((a, t) => a + t.length, 0);
+        const bounds = []; let acc = 0; texts.forEach((t) => { acc += t.length; bounds.push(acc); });
+        let n = 0;
+        const step = () => {
+          n++; ty.draw(n);
+          if (n >= total) return;
+          ty.timer = setTimeout(step, bounds.includes(n) ? 520 : 26);
+        };
+        step();
+      };
+      ty.reset = () => { if (!ty.on && ty.n === 0) return; clearTimeout(ty.timer); ty.on = false; ty.n = 0; ty.draw(0); };
+      ty.reset();
+      return ty;
+    };
+    this.tyLogo = mkTyper('g423-logotxt');
+    this.tyGarage = null;
+    // What we do: language cycling + step reveal
+    const wwd = document.getElementById('g423-wwd');
+    const LANGS = ['프로젝트 과정', 'プロジェクトの流れ', '项目流程', 'Processus du projet', 'Projektablauf', 'Proceso del proyecto', 'Процесс проекта', 'Project Process'];
+    this.wwdT = 0;
+    this.cyc = {};
+    const mkCycle = (el, langs, key) => () => {
+      if (!el) return;
+      clearInterval(this.cyc[key]);
+      let i = 0;
+      this.cyc[key] = setInterval(() => {
+        el.textContent = langs[i];
+        i++;
+        if (i >= langs.length) clearInterval(this.cyc[key]);
+      }, 110);
+    };
+    const cycle = mkCycle(wwd, LANGS, 'wwd');
+    const svc = document.getElementById('g423-svc');
+    const cycleSvc = mkCycle(svc, ['우리가 하는 일', '私たちの仕事', '我们做什么', 'Ce que nous faisons', 'Was wir tun', 'Lo que hacemos', 'Что мы делаем', 'What we do'], 'svc');
+    if (wwd) wwd.addEventListener('mouseenter', cycle);
+    if (svc) svc.addEventListener('mouseenter', cycleSvc);
+    this.cycleWwd = cycle;
+    const sm = (x) => { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); };
+    const reveal = (sel, on) => {
+      document.querySelectorAll(sel).forEach((el, idx) => {
+        if (on) { el.style.transitionDelay = ((idx % 5) * 0.11) + 's'; el.classList.add('g423in'); setTimeout(() => { el.style.transitionDelay = '0s'; }, 1500); }
+        else { el.style.transitionDelay = '0s'; el.classList.remove('g423in'); }
+      });
+    };
+    let act1 = false, act2 = false;
+    this.sceneTick = () => {
+      const sc = document.getElementById('g423-services');
+      const p1 = document.getElementById('g423-pan1');
+      if (!sc || !p1) return;
+      const vh = window.innerHeight || 900;
+      const r = sc.getBoundingClientRect();
+      const enter = sm((1 - r.top / vh) / 0.65);
+      const q = Math.max(0, Math.min(1, -r.top / Math.max(1, r.height - vh)));
+      const v1 = enter;
+      p1.style.opacity = v1.toFixed(3);
+      p1.style.filter = v1 > 0.995 ? 'none' : 'blur(' + ((1 - v1) * 6).toFixed(1) + 'px)';
+      p1.style.transform = 'translateY(' + ((1 - v1) * 28).toFixed(1) + 'px)';
+      p1.style.pointerEvents = v1 > 0.5 ? 'auto' : 'none';
+      const ft = document.getElementById('g423-foot');
+      if (ft) { const fv = sm((q - 0.12) / 0.3) * v1; ft.style.opacity = fv.toFixed(3); ft.style.transform = 'translateY(' + ((1 - fv) * 10).toFixed(1) + 'px)'; }
+      if (v1 > 0.6 && !act1) { act1 = true; cycleSvc(); setTimeout(cycle, 350); reveal('#g423-pan1 .g423rev', true); }
+      else if (v1 < 0.04 && act1) { act1 = false; reveal('#g423-pan1 .g423rev', false); }
+      // book fades/blurs away as it scrolls up (closed state)
+      const st = document.getElementById('g423-stage'), ab = document.getElementById('g423-about');
+      if (st && ab && !this.opened) {
+        const rb = ab.getBoundingClientRect().bottom / vh;
+        const bv = sm((rb - 0.1) / 0.45);
+        st.style.opacity = bv.toFixed(3);
+        st.style.filter = bv > 0.995 ? 'none' : 'blur(' + ((1 - bv) * 5).toFixed(1) + 'px)';
+      } else if (st) { st.style.opacity = '1'; st.style.filter = 'none'; }
+    };
+    const N = 6;
+    const apply = (p) => {
+      const h2e = document.getElementById('g423-hint2'); if (h2e && this.opened) h2e.style.opacity = p > 0.2 ? '0' : '1';
+      const q0 = Math.max(0, Math.min(1, (p - (N - 1) - 0.1) / 0.8));
+      const q = 0.5 - 0.5 * Math.cos(Math.PI * q0);
+      const book = document.getElementById('g423-book');
+      if (book) { book.style.transform = 'translate(calc(-50% - ' + (q * 23).toFixed(3) + 'vw), -50%) scale(' + (1 - 0.2 * q).toFixed(4) + ')'; book.style.opacity = (1 - Math.max(0, Math.min(1, (p - N - 0.05) / 0.4))).toFixed(3); }
+      ['g423-back', 'g423-spine', 'g423-thread'].forEach((id) => { const el = document.getElementById(id); if (el) el.style.opacity = ((1 - q) * (id === 'g423-thread' ? 1 - (this.openO || 0) : 1)).toFixed(3); });
+      const s5 = document.getElementById('g423-sh5');
+      if (s5) { s5.style.transform = 'translateZ(calc(var(--gap) * -5))'; s5.style.background = 'rgba(247, 247, 244, ' + (0.42 * (1 - q)).toFixed(3) + ')'; s5.style.boxShadow = '0 0 0 1px rgba(0, 0, 0, ' + (0.05 * (1 - q)).toFixed(3) + ')'; }
+      const gt = document.getElementById('g423-garagetxt');
+      if (gt) { const gq = Math.max(0, Math.min(1, (p - N - 0.5) / 0.4)); gt.style.opacity = gq.toFixed(3); if (this.tyGarage) { if (gq > 0.5) this.tyGarage.start(); else if (gq < 0.02) this.tyGarage.reset(); } gt.style.transform = 'translate(-50%, calc(-50% + ' + ((1 - gq) * 24).toFixed(1) + 'px))'; }
+      const lt = document.getElementById('g423-logotxt');
+      if (lt) { const tq = Math.max(0, Math.min(1, (q - 0.65) / 0.35)); const out = Math.max(0, Math.min(1, (p - N - 0.05) / 0.4)); lt.style.opacity = (tq * (1 - out)).toFixed(3); if (this.tyLogo) { if (tq > 0.5 && out < 0.5) this.tyLogo.start(); else if (tq < 0.02) this.tyLogo.reset(); } lt.style.transform = 'translateY(calc(-50% + ' + ((1 - tq) * 24).toFixed(1) + 'px))'; }
+      for (let i = 0; i < N - 1; i++) {
+        const el = document.getElementById('g423-sh' + i);
+        if (!el) continue;
+        const t = Math.max(0, Math.min(1, (p - i - 0.12) / 0.76));
+        const e = 0.5 - 0.5 * Math.cos(Math.PI * t);
+        const bend = Math.sin(Math.PI * e);
+        const ang = -178 * e;
+        el.style.transform = 'translateZ(calc(var(--gap) * ' + (-i) + ')) rotateY(' + ang.toFixed(2) + 'deg) skewY(' + (-2.6 * bend).toFixed(3) + 'deg) scale(' + (1 - 0.015 * bend).toFixed(4) + ')';
+        el.style.opacity = String(1 - Math.max(0, Math.min(1, (e - 0.86) / 0.14)));
+        el.style.boxShadow = '0 0 0 1px rgba(0,0,0,0.05), ' + (40 * bend).toFixed(1) + 'px 0 ' + (90 * bend).toFixed(1) + 'px rgba(0,0,0,' + (0.16 * bend).toFixed(3) + ')';
+        const sh = document.getElementById('g423-shd' + i);
+        if (sh) sh.style.opacity = (0.9 * bend).toFixed(3);
+      }
+    };
+    const loop = () => {
+      const d = this.target - this.cur;
+      this.cur += d * 0.075;
+      if (Math.abs(d) < 0.0004) this.cur = this.target;
+      apply(this.cur);
+      this.raf = this.cur === this.target ? 0 : requestAnimationFrame(loop);
+    };
+    this.onScroll = () => {
+      if (this.sceneTick) this.sceneTick();
+      const sec = document.getElementById('g423-about');
+      const stage = document.getElementById('g423-stage');
+      if (!sec || !stage) return;
+      const r = sec.getBoundingClientRect();
+      const bl = document.getElementById('g423-blur');
+      if (bl) bl.style.opacity = String(Math.max(0, Math.min(1, (window.innerHeight - r.bottom) / 240)));
+      const span = Math.max(1, r.height - stage.offsetHeight);
+      if (!this.opened) { this.target = 0; return; }
+      const ratio = -r.top / span;
+      this.target = Math.min(N + 1, Math.max(0, Math.min(1, ratio)) * (N + 1.3));
+      if (this.closeBook && !this.isAnim()) {
+        const vh = stage.offsetHeight || window.innerHeight;
+        if (r.bottom < vh * 0.4) { this.closeBook(true); return; }
+        if (this.target >= N + 0.7) {
+          if (!this.endT) this.endT = setTimeout(() => {
+            this.endT = 0;
+            const rr = sec.getBoundingClientRect();
+            this.closeBook(rr.bottom < vh * 0.85);
+          }, 2400);
+        } else if (this.endT) { clearTimeout(this.endT); this.endT = 0; }
+      }
+      if (!this.raf) this.raf = requestAnimationFrame(loop);
+    };
+    this.opened = false; this.ang = 0;
+    const spin = document.getElementById('g423-spin');
+    const FULL = 'calc(7.6 * min(110vh, 990px) + 100vh)';
+    let last = performance.now(), t0 = last, anim = null;
+    const ease = (x) => x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+    const bookEl = document.getElementById('g423-book');
+    const buildTail = () => {
+      const host = document.getElementById('g423-tail');
+      if (!host || !bookEl) return;
+      const W = bookEl.offsetWidth, H = bookEl.offsetHeight;
+      if (!W) return;
+      const STR = [[[1.8, 15], [1.8, 9], [0.6, 4], [-0.8, 5], [-2.6, 6.4], [-2.4, 16], [-3.2, 24], [-3.6, 29], [-2.6, 33], [-3.4, 37]], [[1.8, 15], [2.2, 8.5], [0.2, 3], [-1.4, 4.4], [-3, 6], [-2, 17], [-2.6, 25], [-3, 30], [-2, 34], [-2.6, 38.5]]];
+      const bez = (a, b, c, d, t) => { const u = 1 - t; return u * u * u * a + 3 * u * u * t * b + 3 * u * t * t * c + t * t * t * d; };
+      let html = '';
+      const th = Math.max(3, W * 0.0048);
+      STR.forEach((P, si) => {
+      const pts = [];
+      for (let seg = 0; seg < 3; seg++) {
+        const a = P[seg * 3], b = P[seg * 3 + 1], c = P[seg * 3 + 2], d = P[seg * 3 + 3];
+        for (let k = (seg ? 1 : 0); k <= 8; k++) { const t = k / 8; pts.push([bez(a[0], b[0], c[0], d[0], t) * W / 100, bez(a[1], b[1], c[1], d[1], t) * H / 100]); }
+      }
+      for (let i = 0; i < pts.length - 1; i++) {
+        const [x1, y1] = pts[i], [x2, y2] = pts[i + 1];
+        const len = Math.hypot(x2 - x1, y2 - y1) + th * 0.6, ang = Math.atan2(y2 - y1, x2 - x1) * 180 / Math.PI;
+        const z = 1.2 + si * 1.4 + Math.sin(i / (pts.length - 1) * Math.PI) * (10 + si * 4);
+        for (let r = 0; r < 4; r++) {
+          html += '<div style="position:absolute;left:' + x1.toFixed(2) + 'px;top:' + (y1 - th / 2).toFixed(2) + 'px;width:' + len.toFixed(2) + 'px;height:' + th.toFixed(2) + 'px;border-radius:' + th + 'px;transform-origin:0 50%;transform:translateZ(' + z.toFixed(2) + 'px) rotateZ(' + ang.toFixed(2) + 'deg) rotateX(' + (r * 45) + 'deg);background:linear-gradient(180deg,#a92a19,#F04B36 30%,#ff9a8a 50%,#F04B36 70%,#a92a19)"></div>';
+        }
+      }
+      });
+      host.innerHTML = html;
+    };
+    buildTail();
+    this.onResizeTail = buildTail;
+    window.addEventListener('resize', buildTail);
+    const fills = Array.from(document.querySelectorAll('#g423-book .g423fill'));
+    const setOpen = (o) => {
+      this.openO = o;
+      const thr = document.getElementById('g423-thread'); if (thr) { thr.style.opacity = (1 - o).toFixed(3); thr.style.visibility = o >= 0.999 ? 'hidden' : 'visible'; }
+      if (bookEl) bookEl.style.setProperty('--gap', (2.1 - 1.1 * o).toFixed(3) + 'px');
+      const gr = document.getElementById('g423-ground'); if (gr) gr.style.opacity = (1 - o).toFixed(3);
+      fills.forEach((f) => { f.style.opacity = (1 - o).toFixed(3); f.style.display = o >= 0.999 ? 'none' : ''; });
+    };
+    setOpen(0);
+    const spinLoop = (now) => {
+      const dt = Math.min(64, now - last); last = now;
+      let tilt = -9 + 3 * Math.sin((now - t0) / 1900), sc = 0.6, ty = -2;
+      if (!anim) {
+        this.ang += dt * 0.024;
+      } else if (anim.kind === 'open') {
+        const k = Math.min(1, (now - anim.t) / 1600), e = ease(k);
+        this.ang = anim.a + (anim.to - anim.a) * e;
+        tilt = anim.tilt * (1 - e); sc = 0.6 + 0.4 * e; ty = -2 * (1 - e); setOpen(e);
+        if (k >= 1) {
+          anim = null;
+          if (spin) spin.style.transform = 'none';
+          this.opened = true; this.spinRaf = 0;
+          const sec = document.getElementById('g423-about');
+          if (sec) sec.style.height = FULL;
+          const h2 = document.getElementById('g423-hint2'); if (h2) h2.style.opacity = '1';
+          const stp = document.getElementById('g423-steps');
+          requestAnimationFrame(() => [stp, document.getElementById('g423-services')].forEach((el) => { if (el) { el.style.transition = 'none'; el.style.opacity = '1'; } }));
+          this.onScroll();
+          return;
+        }
+      } else {
+        const k = Math.max(0, Math.min(1, (now - anim.t) / 1400)), e = ease(k);
+        this.ang += dt * 0.024 * e;
+        tilt = tilt * e; sc = 1 - 0.4 * e; ty = -2 * e; setOpen(1 - e);
+        if (k >= 1) anim = null;
+      }
+      this.tilt = tilt;
+      if (spin) spin.style.transform = 'translateY(' + ty.toFixed(3) + '%) scale(' + sc.toFixed(4) + ') rotateX(' + tilt.toFixed(2) + 'deg) rotateY(' + this.ang.toFixed(2) + 'deg)';
+      this.spinRaf = requestAnimationFrame(spinLoop);
+    };
+    this.spinRaf = requestAnimationFrame(spinLoop);
+    const hint = () => document.getElementById('g423-hint');
+    this.isAnim = () => !!anim;
+    this.onOpen = () => {
+      if (anim) return;
+      if (!this.opened) {
+        const a = this.ang % 360;
+        this.ang = a;
+        anim = { kind: 'open', t: performance.now(), a, to: a < 40 ? 0 : 360, tilt: this.tilt || -9 };
+        const secO = document.getElementById('g423-about');
+        if (secO) { try { secO.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { secO.scrollIntoView(); } }
+        if (hint()) hint().style.opacity = '0';
+        const stp = document.getElementById('g423-steps');
+        [stp, document.getElementById('g423-services')].forEach((el) => { if (el) { el.style.transition = 'opacity 1.1s ease'; el.style.opacity = '0'; } });
+        return;
+      }
+      this.closeBook(false);
+    };
+    const scrollParent = (el) => {
+      let p = el && el.parentElement;
+      while (p && p !== document.body) {
+        const cs = getComputedStyle(p);
+        if (/(auto|scroll)/.test(cs.overflowY) && p.scrollHeight > p.clientHeight) return p;
+        p = p.parentElement;
+      }
+      return document.scrollingElement || document.documentElement;
+    };
+    this.closeBook = (silent) => {
+      if (!this.opened || anim) return;
+      clearTimeout(this.endT); this.endT = 0;
+      this.opened = false;
+      this.target = 0;
+      { const h2c = document.getElementById('g423-hint2'); if (h2c) h2c.style.opacity = '0'; }
+      const sec = document.getElementById('g423-about');
+      const stp = document.getElementById('g423-steps');
+      const svcSec = document.getElementById('g423-services');
+      if (this.tyLogo) this.tyLogo.reset();
+      if (this.tyGarage) this.tyGarage.reset();
+      if (silent) {
+        const sp = scrollParent(sec);
+        const before = sec ? sec.getBoundingClientRect().bottom : 0;
+        if (sec) sec.style.height = '100vh';
+        const after = sec ? sec.getBoundingClientRect().bottom : 0;
+        if (sp) sp.scrollTop += (after - before);
+        this.cur = 0; apply(0);
+        this.ang = 0; last = performance.now();
+        anim = { kind: 'close', t: performance.now() };
+      } else {
+        if (!this.raf) this.raf = requestAnimationFrame(loop);
+        [stp, svcSec].forEach((el) => { if (el) { el.style.transition = 'none'; el.style.opacity = '0'; } });
+        if (sec) { sec.style.height = '100vh'; try { sec.scrollIntoView({ block: 'start' }); } catch (e) {} }
+        setTimeout(() => [stp, svcSec].forEach((el) => { if (el) { el.style.transition = 'opacity 1.2s ease'; el.style.opacity = '1'; } }), 700);
+        this.ang = 0; last = performance.now();
+        anim = { kind: 'close', t: performance.now() + 500 };
+      }
+      if (hint()) hint().style.opacity = '1';
+      if (!this.spinRaf) this.spinRaf = requestAnimationFrame(spinLoop);
+    };
+    const stageEl = document.getElementById('g423-stage');
+    if (stageEl) stageEl.addEventListener('click', this.onOpen);
+    document.addEventListener('scroll', this.onScroll, { capture: true, passive: true });
+    window.addEventListener('resize', this.onScroll);
+    apply(0);
+    this.onScroll();
+    this.lateT = [120, 400, 800, 1300, 1900].map((t) => setTimeout(() => { if (this.onScroll) this.onScroll(); }, t));
+  }
+  componentWillUnmount() {
+    document.removeEventListener('scroll', this.onScroll, { capture: true });
+    window.removeEventListener('resize', this.onScroll);
+    cancelAnimationFrame(this.raf);
+    cancelAnimationFrame(this.spinRaf);
+    (this.lateT || []).forEach((t) => clearTimeout(t));
+    clearTimeout(this.endT);
+    Object.values(this.cyc || {}).forEach((t) => clearInterval(t));
+    window.removeEventListener('resize', this.onResizeTail);
+    const stageEl = document.getElementById('g423-stage');
+    if (stageEl) stageEl.removeEventListener('click', this.onOpen);
+    if (this.tyLogo) clearTimeout(this.tyLogo.timer);
+    if (this.tyGarage) clearTimeout(this.tyGarage.timer);
+  }
+  renderVals() {
+    return { showBack: !(this.props.embedded ?? false) };
+  }
+}
+
+window.AboutComponent = AboutComponent;
+</script>
+<script>
+(function () {
+  'use strict';
+  var root = document.getElementById('g423-root');
+  if (!root) return;
+  var K = 3;
+  var state = { mx: 0, my: 0, sp: 0, dy: 55, post: null };
+
+  /* ---- mouse tilt ---- */
+  var pan = root.querySelector('.pan');
+  var depths = root.querySelectorAll('.depth, .gdepth');
+  var hero = document.getElementById('top');
+  var mraf = 0;
+  function applyMouse() {
+    var mx = state.mx, my = state.my;
+    if (pan) pan.style.transform = 'rotateX(' + (my * -K * 2.5).toFixed(2) + 'deg) rotateY(' + (mx * K * 4).toFixed(2) + 'deg)';
+    var t = 'translate(' + (mx * K * 4).toFixed(1) + 'px, ' + (my * K * 4).toFixed(1) + 'px)';
+    depths.forEach(function (d) { d.style.transform = t; });
+  }
+  if (hero) {
+    hero.addEventListener('mousemove', function (e) {
+      var r = hero.getBoundingClientRect();
+      var mx = ((e.clientX - r.left) / r.width - 0.5) * 2;
+      var my = ((e.clientY - r.top) / r.height - 0.5) * 2;
+      if (mraf) cancelAnimationFrame(mraf);
+      mraf = requestAnimationFrame(function () { state.mx = mx; state.my = my; applyMouse(); });
+    });
+    hero.addEventListener('mouseleave', function () { state.mx = 0; state.my = 0; applyMouse(); });
+  }
+
+  /* ---- nav language hover ---- */
+  var langs = {
+    about: ['ABOUT', '소개', '概要', 'À PROPOS', 'ÜBER UNS', 'ACERCA', 'О НАС'],
+    insta: ['INSTAGRAM', '인스타그램', 'インスタグラム', 'Инстаграм', 'ИНСТА', 'INSTAGRAM'],
+    consult: ['CONTACT', '상담신청', 'ご相談', '咨询', 'CONTACTO', 'KONTAKT']
+  };
+  var timers = {};
+  function bindLang(el, key) {
+    if (!el) return;
+    el.addEventListener('mouseenter', function () {
+      clearInterval(timers[key]);
+      var i = 0;
+      timers[key] = setInterval(function () { i = (i + 1) % langs[key].length; el.textContent = langs[key][i]; }, 90);
+    });
+    el.addEventListener('mouseleave', function () { clearInterval(timers[key]); el.textContent = langs[key][0]; });
+  }
+  var aboutLink = document.getElementById('g423-aboutlink');
+  bindLang(aboutLink, 'about');
+  bindLang(document.getElementById('g423-instalink'), 'insta');
+
+  /* ---- project data (content/projects.json, edited in /admin) ---- */
+  var PROJECTS = [];
+  var SLOT_STYLE = "width: 100%; height: calc(100vh - clamp(20px, 2.8vw, 36px)); overflow: hidden; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #f9f9f8; scroll-snap-align: center; background: __SBG__";
+  var SLOT_BG = ['__BG__', '#b9b4ab', '#9aa3a8', '#7d7a74'];
+  function esc(t) { return String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function applyCovers() {
+    var cards = root.querySelectorAll('.cut');
+    cards.forEach(function (c, i) {
+      var p = PROJECTS[i];
+      if (p && p.cover) {
+        c.style.backgroundImage = 'url("' + String(p.cover).replace(/"/g, '%22') + '")';
+        c.style.backgroundSize = 'cover';
+        c.style.backgroundPosition = 'center';
+        c.textContent = '';
+      }
+    });
+  }
+  fetch('content/projects.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+    if (d && Array.isArray(d.projects)) { PROJECTS = d.projects; applyCovers(); }
+  }).catch(function () {});
+
+  /* ---- post overlay (project / about): zooms out of the clicked photo, shrinks back on close ---- */
+  var tplProject = document.getElementById('tpl-project').innerHTML;
+  var tplAbout = document.getElementById('tpl-about').innerHTML;
+  var aboutBody = document.getElementById('tpl-about-body').innerHTML;
+  var postEl = null, aboutInst = null, postCard = null, closing = false, closeT = 0;
+  function rectClip(r) {
+    var W = window.innerWidth, H = window.innerHeight;
+    return 'inset(' + Math.max(0, r.top).toFixed(0) + 'px ' + Math.max(0, W - r.right).toFixed(0) + 'px ' + Math.max(0, H - r.bottom).toFixed(0) + 'px ' + Math.max(0, r.left).toFixed(0) + 'px round 6px)';
+  }
+  function removePost() {
+    if (aboutInst) { try { aboutInst.componentWillUnmount(); } catch (e) {} aboutInst = null; }
+    if (postEl) { postEl.remove(); postEl = null; }
+    state.post = null; closing = false; postCard = null;
+    document.documentElement.style.overflow = '';
+  }
+  function closePost() {
+    if (!postEl || closing) return;
+    closing = true;
+    postEl.scrollTop = 0;
+    if (postCard) {
+      var r = postCard.getBoundingClientRect();
+      if (r.width > 4 && r.bottom > 0 && r.top < window.innerHeight) {
+        postEl.style.setProperty('--clip-from', rectClip(r));
+        var hero = postEl.querySelector('.post-hero');
+        if (hero) hero.style.transformOrigin = Math.round(r.left + r.width / 2) + 'px ' + Math.round(r.top + r.height / 2) + 'px';
+      }
+    }
+    postEl.classList.add('closing');
+    clearTimeout(closeT);
+    closeT = setTimeout(removePost, 720);
+  }
+  function openFrom(el, kind) {
+    clearTimeout(closeT); removePost();
+    var cards = Array.prototype.slice.call(document.querySelectorAll('.cut'));
+    var idx = cards.indexOf(el);
+    var cs = getComputedStyle(el);
+    var r = el.getBoundingClientRect();
+    var origin = ((r.left + r.width / 2) / window.innerWidth * 100).toFixed(1) + '% ' + ((r.top + r.height / 2) / window.innerHeight * 100).toFixed(1) + '%';
+    var opx = Math.round(r.left + r.width / 2) + 'px ' + Math.round(r.top + r.height / 2) + 'px';
+    var no = String(idx + 1); if (no.length < 2) no = '0' + no;
+    var markup;
+    if (kind === 'about') {
+      markup = tplAbout.replace('__ABOUT__', aboutBody);
+    } else {
+      var p = PROJECTS[idx] || {};
+      var photos = [p.cover].concat(Array.isArray(p.photos) ? p.photos : []).filter(Boolean).slice(0, 4);
+      var slots = '';
+      for (var i = 0; i < 4; i++) {
+        var bg = i === 0 ? (cs.backgroundColor || '#d9d4ca') : SLOT_BG[i];
+        var src = photos[i];
+        if (i > 0 && !src && photos.length > 0) continue;
+        slots += '<div data-picture-slot="" style="' + SLOT_STYLE.replace('__SBG__', bg) + '">' +
+          (src ? '<img src="' + esc(src) + '" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block">' : (i === 0 ? '' : '인테리어 사진 ' + (i + 1))) + '</div>\n';
+      }
+      var paras = String(p.text || '').split(/\n\s*\n/).map(function (t) { return t.trim(); }).filter(Boolean);
+      var text = paras.length ? paras.map(function (t) { return '<p style="margin: 0">' + esc(t).replace(/\n/g, '<br>') + '</p>'; }).join('\n')
+        : '<p style="margin: 0">[이 공간을 처음 만났을 때의 모습과 의뢰인의 이야기를 적어 주세요.]</p>';
+      markup = tplProject
+        .split('__SLOTS__').join(slots)
+        .split('__NO__').join(no)
+        .split('__TITLE__').join(esc(p.title || '[프로젝트 이름]'))
+        .split('__LOC__').join(esc(p.location || '[지역]'))
+        .split('__SPACE__').join(esc(p.space || '[주거 / 상업]'))
+        .split('__AREA__').join(esc(p.area || '[00평]'))
+        .split('__PERIOD__').join(esc(p.period || '[0주]'))
+        .split('__TEXT__').join(text);
+    }
+    markup = markup.split('__KIND__').join(kind).split('__ORIGIN__').join(origin).split('__OPX__').join(opx).split('__CLIP__').join(rectClip(r));
+    var wrap = document.createElement('div');
+    wrap.innerHTML = markup.trim();
+    postEl = wrap.firstElementChild;
+    root.appendChild(postEl);
+    postCard = idx >= 0 ? el : null;
+    state.post = { kind: kind };
+    postEl.querySelectorAll('[data-close]').forEach(function (b) { b.addEventListener('click', closePost); });
+    if (kind === 'about' && window.AboutComponent) {
+      aboutInst = new window.AboutComponent({ embedded: true });
+      try { aboutInst.componentDidMount(); } catch (e) { console.error(e); }
+      [120, 400, 800, 1300, 1800].forEach(function (t) { setTimeout(function () { if (aboutInst && aboutInst.onScroll) aboutInst.onScroll(); }, t); });
+    }
+  }
+  root.querySelectorAll('.cut').forEach(function (c) {
+    c.addEventListener('click', function () { openFrom(c, 'project'); });
+  });
+  if (aboutLink) aboutLink.addEventListener('click', function (e) {
+    e.preventDefault();
+    var cards = Array.prototype.slice.call(document.querySelectorAll('.gather .cut'));
+    var best = null, area = 0;
+    cards.forEach(function (c) { var r = c.getBoundingClientRect(); var a = r.width * r.height; if (a > area && r.bottom > 0 && r.top < window.innerHeight) { area = a; best = c; } });
+    openFrom(best || document.body, 'about');
+  });
+  window.addEventListener('keydown', function (e) { if (e.key === 'Escape' && state.post && !document.getElementById('g423-consult')) closePost(); });
+  if (location.hash === '#about' && aboutLink) setTimeout(function () { aboutLink.click(); }, 6500);
+
+  /* ---- consult (residential / commercial Naver forms) ---- */
+var openConsult = (e) => {
+      if (e && e.preventDefault) e.preventDefault();
+      if (document.getElementById('g423-consult')) return;
+      const css = `
+#g423-consult{position:fixed;inset:0;z-index:95;background:#fff;overflow-y:auto;display:flex;box-sizing:border-box;font-family:Pretendard,'Noto Sans KR',sans-serif;color:#2a2a2a;animation:g423cIn .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes g423cIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+#g423-consult.out{animation:g423cOut .55s cubic-bezier(.4,0,.2,1) both;pointer-events:none}
+@keyframes g423cOut{from{opacity:1;transform:none;filter:blur(0)}to{opacity:0;transform:translateY(18px);filter:blur(6px)}}
+#g423-consult .cw{width:100%;max-width:760px;box-sizing:border-box;margin:auto;padding:clamp(72px,9vh,100px) clamp(20px,5vw,40px);text-align:center}
+#g423-consult .pick .card{text-align:left}
+#g423-consult .x{position:fixed;top:22px;right:clamp(16px,3vw,40px);width:44px;height:44px;border-radius:50%;border:1px solid #d6d6d3;background:#fff;font-size:18px;color:#3a3a3a}
+#g423-consult h2{margin:0 0 10px;font-size:clamp(34px,5vw,56px);font-weight:600;letter-spacing:-.04em;color:#3a3a3a}
+#g423-consult .sub{margin:0 0 clamp(32px,5vh,56px);font-size:15px;color:#8a8a87}
+#g423-consult .pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+#g423-consult .pick .card{text-decoration:none;color:inherit;box-sizing:border-box;display:flex;flex-direction:column;gap:10px;padding:clamp(28px,4vw,44px);border:1px solid #e3e3e0;border-radius:18px;transition:border-color .3s,transform .4s cubic-bezier(.2,.8,.2,1),background .3s}
+#g423-consult .pick .card:hover{border-color:#2F9DD9;transform:translateY(-4px);background:#f7fbfe}
+#g423-consult .pick b{font-size:clamp(24px,3vw,32px);font-weight:600;letter-spacing:-.03em}
+#g423-consult .pick span{font-size:14px;color:#8a8a87;line-height:1.6}
+#g423-consult .pick i{font-style:normal;margin-top:8px;font-size:13px;color:#2F9DD9}
+#g423-consult .pick em{font-style:normal;font-size:12px;letter-spacing:.14em;color:#2F9DD9}
+#g423-consult form{display:grid;grid-template-columns:1fr 1fr;gap:20px 18px}
+#g423-consult label{display:flex;flex-direction:column;gap:8px;font-size:13px;color:#6b6b68}
+#g423-consult label.full{grid-column:1/-1}
+#g423-consult input,#g423-consult select,#g423-consult textarea{font:inherit;font-size:15px;color:#2a2a2a;padding:13px 14px;border:1px solid #dcdcd9;border-radius:10px;background:#fff;outline:none;transition:border-color .2s}
+#g423-consult input:focus,#g423-consult select:focus,#g423-consult textarea:focus{border-color:#2F9DD9}
+#g423-consult textarea{min-height:130px;resize:vertical}
+#g423-consult .req::after{content:" *";color:#F04B36}
+#g423-consult .agree{grid-column:1/-1;flex-direction:row;align-items:center;gap:10px;font-size:13px}
+#g423-consult .agree input{width:16px;height:16px;padding:0}
+#g423-consult .row{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:8px}
+#g423-consult .back{all:unset;font-size:14px;color:#8a8a87}
+#g423-consult .send{all:unset;padding:15px 34px;border-radius:999px;background:#2F9DD9;color:#fff;font-size:15px;font-weight:600;letter-spacing:.02em;transition:background .2s}
+#g423-consult .send:hover{background:#1c86c2}
+#g423-consult .tag{display:inline-block;margin-bottom:14px;padding:6px 12px;border-radius:999px;background:#eef6fc;color:#2F9DD9;font-size:12px;letter-spacing:.08em}
+#g423-consult .done{text-align:center;padding-top:8vh}
+#g423-consult .done p{font-size:16px;line-height:1.9;color:#6b6b68}
+#g423-consult .err{grid-column:1/-1;margin:0;color:#F04B36;font-size:13px;min-height:1em}
+@media(max-width:640px){#g423-consult form{grid-template-columns:1fr}}`;
+      const wrap = document.createElement('div');
+      wrap.id = 'g423-consult';
+      wrap.innerHTML = '<style>' + css + '</style><button type="button" class="x" aria-label="닫기">×</button><div class="cw"></div>';
+      document.body.appendChild(wrap);
+      const cw = wrap.querySelector('.cw');
+      let closing = false;
+      const close = () => { if (closing) return; closing = true; window.removeEventListener('keydown', onKey); wrap.classList.add('out'); setTimeout(() => wrap.remove(), 560); };
+      const onKey = (ev) => { if (ev.key === 'Escape') close(); };
+      window.addEventListener('keydown', onKey);
+      wrap.querySelector('.x').addEventListener('click', close);
+      const LINKS = { home: 'https://naver.me/5vJgbzqC', biz: 'https://naver.me/xM5Tvgj6' };
+      const showPick = () => {
+        cw.innerHTML = '<h2>상담 신청</h2><p class="sub">어떤 공간을 준비하고 계신가요?</p><div class="pick">'
+          + '<a class="card" href="' + LINKS.home + '" target="_blank" rel="noopener"><em>RESIDENTIAL</em><b>주거공간</b><span>아파트 · 주택 · 빌라 · 오피스텔<br>살고 계신, 살게 될 집의 이야기</span><i>상담 신청하기 →</i></a>'
+          + '<a class="card" href="' + LINKS.biz + '" target="_blank" rel="noopener"><em>COMMERCIAL</em><b>상업공간</b><span>카페 · 음식점 · 매장 · 쇼룸 · 오피스<br>브랜드가 시작되는 공간의 이야기</span><i>상담 신청하기 →</i></a></div>'
+          + '<p class="sub" style="margin-top: 28px; font-size: 13px">선택하시면 네이버 상담 신청서가 새 창으로 열려요.</p>';
+      };
+      showPick();
+    };
+
+  var consultLink = document.getElementById('g423-consultlink');
+  bindLang(consultLink, 'consult');
+  if (consultLink) consultLink.addEventListener('click', openConsult);
+
+  /* ---- intro landing offset + scroll/wheel spread ---- */
+  function measure() {
+    if (!hero) return;
+    var r = hero.getBoundingClientRect();
+    var dy = Math.round(r.top + r.height / 2 - window.innerHeight / 2);
+    if (dy !== state.dy) { state.dy = dy; root.style.setProperty('--dy', dy + 'px'); }
+  }
+  measure();
+  window.addEventListener('resize', measure);
+  var top0 = hero ? hero.getBoundingClientRect().top + (window.scrollY || 0) : 110;
+  var wheel = 0, sraf = 0;
+  function update() {
+    if (sraf) return;
+    sraf = requestAnimationFrame(function () {
+      sraf = 0;
+      var moved = hero ? top0 - hero.getBoundingClientRect().top : 0;
+      var fromScroll = Math.max(0, Math.min(1, moved / 320));
+      var sp = Math.max(fromScroll, wheel);
+      if (Math.abs(sp - state.sp) > 0.002) { state.sp = sp; root.style.setProperty('--s', sp.toFixed(3)); }
+    });
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('wheel', function (e) {
+    if (state.post) return;
+    wheel = Math.max(0, Math.min(1, wheel + e.deltaY / 500));
+    update();
+  }, { passive: true });
+  window.addEventListener('touchmove', function (e) {
+    if (state.post) return;
+    update();
+  }, { passive: true });
+  // touch drag also spreads/collects the sphere on phones
+  var ty0 = null;
+  window.addEventListener('touchstart', function (e) { ty0 = e.touches[0].clientY; }, { passive: true });
+  window.addEventListener('touchmove', function (e) {
+    if (state.post || ty0 == null) return;
+    var y = e.touches[0].clientY; wheel = Math.max(0, Math.min(1, wheel + (ty0 - y) / 400)); ty0 = y; update();
+  }, { passive: true });
+
+  /* ---- background music + sound toggle ---- */
+  try {
+    var au = new Audio('img/bgm.mp4');
+    au.loop = true; au.preload = 'auto'; au.volume = 0;
+    var muted = false, fadeT = 0, eqT = 0;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.setAttribute('aria-label', '사운드 켜기/끄기');
+    btn.style.cssText = 'position:fixed;left:clamp(16px,3vw,40px);bottom:26px;z-index:60;display:flex;align-items:flex-end;gap:8px;padding:0;border:0;background:none;color:#c5c5c5;mix-blend-mode:difference;font:600 11px/1 Pretendard,sans-serif;letter-spacing:.12em';
+    btn.innerHTML = '<span style="display:flex;align-items:flex-end;gap:2px;height:11px">' + [0, 1, 2, 3].map(function () { return '<i style="display:block;width:2px;height:3px;background:currentColor;transition:height .2s"></i>'; }).join('') + '</span><span class="lbl">SOUND OFF</span>';
+    document.body.appendChild(btn);
+    var bars = Array.prototype.slice.call(btn.querySelectorAll('i'));
+    var lbl = btn.querySelector('.lbl');
+    var ui = function () {
+      var on = !au.paused && !muted;
+      lbl.textContent = on ? 'SOUND ON' : 'SOUND OFF';
+      clearInterval(eqT);
+      if (on) eqT = setInterval(function () { bars.forEach(function (b) { b.style.height = (3 + Math.random() * 8).toFixed(1) + 'px'; }); }, 160);
+      else bars.forEach(function (b) { b.style.height = '3px'; });
+    };
+    var fade = function (to, ms, done) {
+      clearInterval(fadeT);
+      var from = au.volume, t0 = performance.now();
+      fadeT = setInterval(function () {
+        var k = Math.min(1, (performance.now() - t0) / ms);
+        au.volume = Math.max(0, Math.min(1, from + (to - from) * k));
+        if (k >= 1) { clearInterval(fadeT); if (done) done(); }
+      }, 30);
+    };
+    var play = function () { au.play().then(function () { fade(0.55, 1800); ui(); }).catch(function () { ui(); }); };
+    var firstGesture = function (e) {
+      if (muted || (e && btn.contains(e.target))) return;
+      window.removeEventListener('pointerdown', firstGesture, true);
+      window.removeEventListener('keydown', firstGesture, true);
+      if (au.paused) play();
+    };
+    window.addEventListener('pointerdown', firstGesture, true);
+    window.addEventListener('keydown', firstGesture, true);
+    btn.addEventListener('click', function (e) {
+      e.preventDefault(); e.stopPropagation();
+      if (au.paused || muted) { muted = false; play(); }
+      else { muted = true; fade(0, 500, function () { au.pause(); ui(); }); ui(); }
+    });
+    au.play().then(function () { fade(0.55, 1800); ui(); }).catch(function () {});
+  } catch (e) {}
+})();
+
+</script>
+</body>
+</html>
