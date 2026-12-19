@@ -127,6 +127,7 @@ a{color:#f9f9f8}a:hover{color:#2F9DD9}
 button:disabled{opacity:.35;cursor:default!important}
 .tex{position:absolute;inset:0;background:url(img/paper.webp) 0 0/100% 100%;opacity:.55}
 .spread::after{content:"";position:absolute;left:47%;width:6%;top:0;bottom:0;background:linear-gradient(90deg,transparent,rgba(0,0,0,.07) 50%,transparent);pointer-events:none}
+@media (max-width:640px){.gather .stack{scale:1.2}.gather .cut{width:calc(var(--w) * .62 * 2.4)}.gather .cut:hover{width:calc(var(--w) * .62 * 2.4 * 1.3)}.bar{top:max(calc(100vh - 104px), 376px)!important;height:104px!important;flex-direction:column;justify-content:center!important;gap:10px}.bar .g423nav{position:static!important;transform:none!important;gap:22px!important}.g423snd{top:22px!important;bottom:auto!important;left:50%!important;transform:translateX(-50%)}}
 @media (max-width:720px){.edit .stack{grid-template-columns:repeat(4,minmax(0,1fr));padding:96px 16px 24px}.navlinks{display:none!important}.bar{grid-template-columns:auto 1fr auto!important}}
 @media (prefers-reduced-motion:reduce){.gather .stack{animation:none!important}.gather .cut{transition:none!important}.intro-on .hcard{opacity:1!important;animation:none!important}.intro-on .intro{display:none!important}.intro-on .site{animation:none!important}.wr{animation:none!important;stroke-dashoffset:0!important}.bulb{animation:none!important;transform:translateY(var(--l))}.st{animation:none!important;stroke-dashoffset:0!important}.logo-mode .tag{animation:none!important}.glogo .sym,.drip,.mist{animation:none!important}.gather .cut,.gather .glogo{animation:none!important;opacity:1!important;transform:translate(-50%,-50%) translate(var(--x,0),var(--y,0))!important}.gather .glogo{transform:translate(-50%,-50%) scale(.42)!important}.pan,.depth{transform:none!important}.cut,.veil,.logo{animation:none!important}.veil,.logo{opacity:1}}
 
@@ -208,10 +209,10 @@ html,body{margin:0}
 </div>
 <div class="site" style="position: relative">
 <div class="bar" style="position: absolute; top: max(calc(100vh - 76px), 404px); left: 0; right: 0; z-index: 40; mix-blend-mode: difference; height: 76px; display: flex; align-items: center; justify-content: center">
-<div style="position: relative">
+<div class="g423logo" style="position: relative">
 <a href="./" aria-label="Garage.423 홈" style="display: block; text-decoration: none"><span style="display: block; height: calc(64px * 0.64); overflow: hidden"><img src="img/logo.svg" alt="Garage.423" style="display: block; height: 64px; width: auto; filter: brightness(0) invert(0.77)"></span></a>
 </div>
-<nav style="position: absolute; right: clamp(16px, 3vw, 40px); top: 50%; transform: translateY(-50%); display: flex; align-items: center; gap: 18px; white-space: nowrap">
+<nav class="g423nav" style="position: absolute; right: clamp(16px, 3vw, 40px); top: 50%; transform: translateY(-50%); display: flex; align-items: center; gap: 18px; white-space: nowrap">
 <a href="#about" id="g423-aboutlink" style="text-decoration: none; color: #c5c5c5; font-size: 11px; font-weight: 600; letter-spacing: 0.12em">ABOUT</a>
 <a id="g423-instalink" href="https://www.instagram.com/garage42.3/" target="_blank" rel="noopener" style="text-decoration: none; color: #c5c5c5; font-size: 11px; font-weight: 600; letter-spacing: 0.12em">INSTAGRAM</a>
 <a href="#consult" id="g423-consultlink" style="text-decoration: none; color: #c5c5c5; font-size: 11px; font-weight: 600; letter-spacing: 0.12em">CONTACT</a>
@@ -1053,6 +1054,7 @@ var openConsult = (e) => {
     var btn = document.createElement('button');
     btn.type = 'button';
     btn.setAttribute('aria-label', '사운드 켜기/끄기');
+    btn.className = 'g423snd';
     btn.style.cssText = 'position:fixed;left:clamp(16px,3vw,40px);bottom:26px;z-index:60;display:flex;align-items:flex-end;gap:8px;padding:0;border:0;background:none;color:#c5c5c5;mix-blend-mode:difference;font:600 11px/1 Pretendard,sans-serif;letter-spacing:.12em';
     btn.innerHTML = '<span style="display:flex;align-items:flex-end;gap:2px;height:11px">' + [0, 1, 2, 3].map(function () { return '<i style="display:block;width:2px;height:3px;background:currentColor;transition:height .2s"></i>'; }).join('') + '</span><span class="lbl">SOUND OFF</span>';
     document.body.appendChild(btn);
