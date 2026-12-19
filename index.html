@@ -793,7 +793,17 @@ window.AboutComponent = AboutComponent;
     });
   }
   fetch('content/projects.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
-    if (d && Array.isArray(d.projects)) { PROJECTS = d.projects; applyCovers(); }
+    if (d && Array.isArray(d.projects)) {
+      // paths saved as "/img/..." become "img/..." so they work under a sub-path (GitHub Pages)
+      var fix = function (u) { return typeof u === 'string' ? u.replace(/^\/(?!\/)/, '') : u; };
+      PROJECTS = d.projects.map(function (p) {
+        p = p || {};
+        p.cover = fix(p.cover);
+        if (Array.isArray(p.photos)) p.photos = p.photos.map(fix);
+        return p;
+      });
+      applyCovers();
+    }
   }).catch(function () {});
 
   /* ---- post overlay (project / about): zooms out of the clicked photo, shrinks back on close ---- */
