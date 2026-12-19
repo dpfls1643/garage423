@@ -854,7 +854,7 @@ window.AboutComponent = AboutComponent;
         var sst = SLOT_STYLE.replace('__SBG__', src ? 'transparent' : bg);
         if (src) sst = sst.replace(/height: calc\(100vh - clamp\(20px, 2\.8vw, 36px\)\)/, 'height: auto; min-height: 0');
         slots += '<div data-picture-slot="" style="' + sst + '">' +
-          (src ? '<img src="' + esc(src) + '" alt="" style="display: block; width: auto; height: auto; max-width: 100%; max-height: calc(100vh - clamp(20px, 2.8vw, 36px))">' : (i === 0 ? '' : '인테리어 사진 ' + (i + 1))) + '</div>\n';
+          (src ? '<img src="' + esc(src) + '" alt="" style="display: block; width: 100%; height: auto">' : (i === 0 ? '' : '인테리어 사진 ' + (i + 1))) + '</div>\n';
       }
       var paras = String(p.text || '').split(/\n\s*\n/).map(function (t) { return t.trim(); }).filter(Boolean);
       var text = paras.length ? paras.map(function (t) { return '<p style="margin: 0">' + esc(t).replace(/\n/g, '<br>') + '</p>'; }).join('\n')
