@@ -29,10 +29,9 @@ collections:
               - { label: 면적, name: area, widget: string, required: false, hint: "예) 32평" }
               - { label: 기간, name: period, widget: string, required: false, hint: "예) 6주" }
               - { label: 대표사진 (메인 화면과 첫 장), name: cover, widget: image, required: false }
-              - label: 인테리어 사진 (최대 3장, 대표사진 다음에 한 장씩 보여요)
+              - label: 인테리어 사진 (개수 제한 없음, 대표사진 다음에 순서대로 보여요)
                 name: photos
                 widget: list
-                max: 3
                 required: false
                 field: { label: 사진, name: photo, widget: image }
               - { label: 소개 글 (빈 줄로 문단을 나눠요), name: text, widget: text, required: false }
